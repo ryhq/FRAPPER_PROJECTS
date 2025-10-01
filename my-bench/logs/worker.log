@@ -1,0 +1,372 @@
+2025-10-01 12:14:47,212 Worker rq:worker:85e12a1fd58d4ed5bddc23ab6a8b0700 started with PID 78842, version 2.4.0
+2025-10-01 12:14:47,212 Subscribing to channel rq:pubsub:85e12a1fd58d4ed5bddc23ab6a8b0700
+2025-10-01 12:14:47,213 *** Listening on home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short, home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default, home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long...
+2025-10-01 12:14:47,214 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short
+2025-10-01 12:14:47,216 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default
+2025-10-01 12:14:47,218 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long
+2025-10-01 12:15:00,452 Worker 85e12a1fd58d4ed5bddc23ab6a8b0700 [PID 78842]: warm shut down requested
+2025-10-01 12:15:00,454 Unsubscribing from channel rq:pubsub:85e12a1fd58d4ed5bddc23ab6a8b0700
+2025-10-01 13:39:25,236 Worker rq:worker:ac76c48625384f5383c2b0908c477f2c started with PID 111602, version 2.4.0
+2025-10-01 13:39:25,236 Subscribing to channel rq:pubsub:ac76c48625384f5383c2b0908c477f2c
+2025-10-01 13:39:25,237 *** Listening on home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short, home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default, home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long...
+2025-10-01 13:39:25,238 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short
+2025-10-01 13:39:25,240 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default
+2025-10-01 13:39:25,241 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long
+2025-10-01 13:45:17,424 Worker ac76c48625384f5383c2b0908c477f2c [PID 111602]: warm shut down requested
+2025-10-01 13:45:17,428 Unsubscribing from channel rq:pubsub:ac76c48625384f5383c2b0908c477f2c
+2025-10-01 13:48:36,539 Worker rq:worker:48dd1ce22696430185e69da49a4583b6 started with PID 115410, version 2.4.0
+2025-10-01 13:48:36,539 Subscribing to channel rq:pubsub:48dd1ce22696430185e69da49a4583b6
+2025-10-01 13:48:36,542 *** Listening on home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short, home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default, home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long...
+2025-10-01 13:48:36,543 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short
+2025-10-01 13:48:36,545 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default
+2025-10-01 13:48:36,547 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long
+2025-10-01 13:49:32,332 Worker 48dd1ce22696430185e69da49a4583b6 [PID 115410]: warm shut down requested
+2025-10-01 13:49:32,336 Unsubscribing from channel rq:pubsub:48dd1ce22696430185e69da49a4583b6
+2025-10-01 13:49:37,427 Worker rq:worker:80e3ea9ce3e343269d260a4fc19ccac4 started with PID 115984, version 2.4.0
+2025-10-01 13:49:37,428 Subscribing to channel rq:pubsub:80e3ea9ce3e343269d260a4fc19ccac4
+2025-10-01 13:49:37,429 *** Listening on home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short, home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default, home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long...
+2025-10-01 13:49:37,429 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short
+2025-10-01 13:49:37,431 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default
+2025-10-01 13:49:37,432 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long
+2025-10-01 14:03:07,577 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short
+2025-10-01 14:03:07,579 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default
+2025-10-01 14:03:07,581 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long
+2025-10-01 14:16:37,675 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short
+2025-10-01 14:16:37,677 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default
+2025-10-01 14:16:37,679 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long
+2025-10-01 14:30:07,790 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short
+2025-10-01 14:30:07,792 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default
+2025-10-01 14:30:07,794 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long
+2025-10-01 14:43:37,835 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short
+2025-10-01 14:43:37,839 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default
+2025-10-01 14:43:37,843 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long
+2025-10-01 14:57:07,968 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short
+2025-10-01 14:57:07,970 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default
+2025-10-01 14:57:07,971 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long
+2025-10-01 15:02:22,955 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.user.user.create_contact', kwargs={'user': <User: doctype=User ricksonenock@gmail.com>, 'ignore_mandatory': T..., method='frappe.core.doctype.user.user.create_contact', site='pocketledger.local', user='Administrator') (pocketledger.local||595ded75-4d14-48eb-8fd5-0ac2d72c3d1e)
+2025-10-01 15:02:24,679 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.user.user.create_contact', kwargs={'user': <User: doctype=User ricksonenock@gmail.com>, 'ignore_mandatory': T..., method='frappe.core.doctype.user.user.create_contact', site='pocketledger.local', user='Administrator') job in 0:00:01.338150s on worker 80e3ea9ce3e343269d260a4fc19ccac4
+2025-10-01 15:02:24,679 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (pocketledger.local||595ded75-4d14-48eb-8fd5-0ac2d72c3d1e)
+2025-10-01 15:02:24,680 Result is kept for 600 seconds
+2025-10-01 15:02:24,692 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.user.user.update_gravatar', kwargs={'name': 'ricksonenock@gmail.com'}, method='frappe.core.doctype.user.user.update_gravatar', site='pocketledger.local', user='Administrator') (pocketledger.local||2edd9454-5dd0-44b0-ba9c-24e8423f28d3)
+2025-10-01 15:02:25,487 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.user.user.update_gravatar', kwargs={'name': 'ricksonenock@gmail.com'}, method='frappe.core.doctype.user.user.update_gravatar', site='pocketledger.local', user='Administrator') job in 0:00:00.785469s on worker 80e3ea9ce3e343269d260a4fc19ccac4
+2025-10-01 15:02:25,488 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (pocketledger.local||2edd9454-5dd0-44b0-ba9c-24e8423f28d3)
+2025-10-01 15:02:25,488 Result is kept for 600 seconds
+2025-10-01 15:09:10,508 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short
+2025-10-01 15:09:10,511 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default
+2025-10-01 15:09:10,513 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long
+2025-10-01 15:22:40,635 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short
+2025-10-01 15:22:40,658 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default
+2025-10-01 15:22:40,661 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long
+2025-10-01 15:36:10,781 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short
+2025-10-01 15:36:10,786 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default
+2025-10-01 15:36:10,789 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long
+2025-10-01 15:49:40,880 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short
+2025-10-01 15:49:40,884 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default
+2025-10-01 15:49:40,886 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long
+2025-10-01 16:00:00,839 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.website.doctype.web_page.web_page.check_publish_status..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') (pocketledger.local||scheduled_job||4smimml4rp)
+2025-10-01 16:00:02,384 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.website.doctype.web_page.web_page.check_publish_status..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') job in 0:00:01.511698s on worker 80e3ea9ce3e343269d260a4fc19ccac4
+2025-10-01 16:00:02,385 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long: Job OK (pocketledger.local||scheduled_job||4smimml4rp)
+2025-10-01 16:00:02,385 Result is kept for 600 seconds
+2025-10-01 16:00:02,395 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short
+2025-10-01 16:00:02,397 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default
+2025-10-01 16:00:02,399 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long
+2025-10-01 16:00:02,401 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.search.sqlite_search.build_index_if_not_exists', 'sche..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') (pocketledger.local||scheduled_job||4smirqk1sd)
+2025-10-01 16:00:03,317 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.search.sqlite_search.build_index_if_not_exists', 'sche..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') job in 0:00:00.908316s on worker 80e3ea9ce3e343269d260a4fc19ccac4
+2025-10-01 16:00:03,318 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (pocketledger.local||scheduled_job||4smirqk1sd)
+2025-10-01 16:00:03,318 Result is kept for 600 seconds
+2025-10-01 16:00:03,333 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.automation.doctype.reminder.reminder.send_reminders', ..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') (pocketledger.local||scheduled_job||4sm6mj5cug)
+2025-10-01 16:00:04,244 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.automation.doctype.reminder.reminder.send_reminders', ..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') job in 0:00:00.901306s on worker 80e3ea9ce3e343269d260a4fc19ccac4
+2025-10-01 16:00:04,244 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (pocketledger.local||scheduled_job||4sm6mj5cug)
+2025-10-01 16:00:04,244 Result is kept for 600 seconds
+2025-10-01 16:00:04,255 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.utils.global_search.sync_global_search', 'scheduled_jo..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') (pocketledger.local||scheduled_job||4sm50ijb4r)
+2025-10-01 16:00:05,105 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.utils.global_search.sync_global_search', 'scheduled_jo..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') job in 0:00:00.841613s on worker 80e3ea9ce3e343269d260a4fc19ccac4
+2025-10-01 16:00:05,105 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (pocketledger.local||scheduled_job||4sm50ijb4r)
+2025-10-01 16:00:05,105 Result is kept for 600 seconds
+2025-10-01 16:00:05,116 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.integrations.doctype.google_calendar.google_calendar.s..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') (pocketledger.local||scheduled_job||4sm65kk07u)
+2025-10-01 16:00:06,126 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.integrations.doctype.google_calendar.google_calendar.s..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') job in 0:00:01.002603s on worker 80e3ea9ce3e343269d260a4fc19ccac4
+2025-10-01 16:00:06,126 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (pocketledger.local||scheduled_job||4sm65kk07u)
+2025-10-01 16:00:06,126 Result is kept for 600 seconds
+2025-10-01 16:00:06,137 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.deferred_insert.save_to_db', 'scheduled_job_type': '4s..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') (pocketledger.local||scheduled_job||4smakiju4f)
+2025-10-01 16:00:07,164 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.deferred_insert.save_to_db', 'scheduled_job_type': '4s..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') job in 0:00:01.019374s on worker 80e3ea9ce3e343269d260a4fc19ccac4
+2025-10-01 16:00:07,164 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (pocketledger.local||scheduled_job||4smakiju4f)
+2025-10-01 16:00:07,165 Result is kept for 600 seconds
+2025-10-01 16:00:07,177 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.queue.retry_sending_emails', 'scheduled_job_type..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') (pocketledger.local||scheduled_job||4smnj1jm30)
+2025-10-01 16:00:08,039 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.queue.retry_sending_emails', 'scheduled_job_type..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') job in 0:00:00.853705s on worker 80e3ea9ce3e343269d260a4fc19ccac4
+2025-10-01 16:00:08,039 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (pocketledger.local||scheduled_job||4smnj1jm30)
+2025-10-01 16:00:08,039 Result is kept for 600 seconds
+2025-10-01 16:00:08,050 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.monitor.flush', 'scheduled_job_type': '4smb54qgpu'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') (pocketledger.local||scheduled_job||4smb54qgpu)
+2025-10-01 16:00:08,892 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.monitor.flush', 'scheduled_job_type': '4smb54qgpu'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') job in 0:00:00.833314s on worker 80e3ea9ce3e343269d260a4fc19ccac4
+2025-10-01 16:00:08,892 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (pocketledger.local||scheduled_job||4smb54qgpu)
+2025-10-01 16:00:08,892 Result is kept for 600 seconds
+2025-10-01 16:00:08,905 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.doctype.email_account.email_account.pull', 'sche..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') (pocketledger.local||scheduled_job||4smbhpdp0k)
+2025-10-01 16:00:09,824 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.doctype.email_account.email_account.pull', 'sche..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') job in 0:00:00.911046s on worker 80e3ea9ce3e343269d260a4fc19ccac4
+2025-10-01 16:00:09,824 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (pocketledger.local||scheduled_job||4smbhpdp0k)
+2025-10-01 16:00:09,824 Result is kept for 600 seconds
+2025-10-01 16:00:09,835 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.pulse.client.send_queued_events', 'scheduled_job_type'..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') (pocketledger.local||scheduled_job||4smvhvtsjt)
+2025-10-01 16:00:10,661 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.pulse.client.send_queued_events', 'scheduled_job_type'..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') job in 0:00:00.818682s on worker 80e3ea9ce3e343269d260a4fc19ccac4
+2025-10-01 16:00:10,662 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (pocketledger.local||scheduled_job||4smvhvtsjt)
+2025-10-01 16:00:10,662 Result is kept for 600 seconds
+2025-10-01 16:00:10,672 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.queue.flush', 'scheduled_job_type': '4smhacknbp'..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') (pocketledger.local||scheduled_job||4smhacknbp)
+2025-10-01 16:00:11,604 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.queue.flush', 'scheduled_job_type': '4smhacknbp'..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') job in 0:00:00.924437s on worker 80e3ea9ce3e343269d260a4fc19ccac4
+2025-10-01 16:00:11,605 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (pocketledger.local||scheduled_job||4smhacknbp)
+2025-10-01 16:00:11,605 Result is kept for 600 seconds
+2025-10-01 16:00:11,617 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.model.utils.link_count.update_link_count', 'scheduled_..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') (pocketledger.local||scheduled_job||4smnoc2609)
+2025-10-01 16:00:12,470 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.model.utils.link_count.update_link_count', 'scheduled_..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') job in 0:00:00.844390s on worker 80e3ea9ce3e343269d260a4fc19ccac4
+2025-10-01 16:00:12,471 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (pocketledger.local||scheduled_job||4smnoc2609)
+2025-10-01 16:00:12,471 Result is kept for 600 seconds
+2025-10-01 16:00:12,482 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.doctype.email_account.email_account.notify_unrep..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') (pocketledger.local||scheduled_job||4smpr93omb)
+2025-10-01 16:00:13,370 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.doctype.email_account.email_account.notify_unrep..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') job in 0:00:00.879981s on worker 80e3ea9ce3e343269d260a4fc19ccac4
+2025-10-01 16:00:13,370 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (pocketledger.local||scheduled_job||4smpr93omb)
+2025-10-01 16:00:13,370 Result is kept for 600 seconds
+2025-10-01 16:00:13,382 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.doctype.notification.notification.trigger_offset..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') (pocketledger.local||scheduled_job||4sme556egq)
+2025-10-01 16:00:14,304 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.doctype.notification.notification.trigger_offset..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') job in 0:00:00.912589s on worker 80e3ea9ce3e343269d260a4fc19ccac4
+2025-10-01 16:00:14,305 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (pocketledger.local||scheduled_job||4sme556egq)
+2025-10-01 16:00:14,305 Result is kept for 600 seconds
+2025-10-01 16:00:14,315 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.core.doctype.prepared_report.prepared_report.expire_st..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') (pocketledger.local||scheduled_job||4sm5hfqv5c)
+2025-10-01 16:00:15,265 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.core.doctype.prepared_report.prepared_report.expire_st..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') job in 0:00:00.941341s on worker 80e3ea9ce3e343269d260a4fc19ccac4
+2025-10-01 16:00:15,265 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long: Job OK (pocketledger.local||scheduled_job||4sm5hfqv5c)
+2025-10-01 16:00:15,265 Result is kept for 600 seconds
+2025-10-01 16:00:15,278 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.website.doctype.personal_data_deletion_request.persona..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') (pocketledger.local||scheduled_job||4smqs4uusf)
+2025-10-01 16:00:16,306 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.website.doctype.personal_data_deletion_request.persona..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') job in 0:00:01.019404s on worker 80e3ea9ce3e343269d260a4fc19ccac4
+2025-10-01 16:00:16,307 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long: Job OK (pocketledger.local||scheduled_job||4smqs4uusf)
+2025-10-01 16:00:16,307 Result is kept for 600 seconds
+2025-10-01 16:00:16,322 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.desk.form.document_follow.send_hourly_updates', 'sched..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') (pocketledger.local||scheduled_job||4sm2rhsmn8)
+2025-10-01 16:00:17,288 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.desk.form.document_follow.send_hourly_updates', 'sched..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') job in 0:00:00.957456s on worker 80e3ea9ce3e343269d260a4fc19ccac4
+2025-10-01 16:00:17,288 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long: Job OK (pocketledger.local||scheduled_job||4sm2rhsmn8)
+2025-10-01 16:00:17,288 Result is kept for 600 seconds
+2025-10-01 16:00:17,302 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.oauth.delete_oauth2_data', 'scheduled_job_type': '4smn..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') (pocketledger.local||scheduled_job||4smnd99177)
+2025-10-01 16:00:18,268 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.oauth.delete_oauth2_data', 'scheduled_job_type': '4smn..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') job in 0:00:00.958081s on worker 80e3ea9ce3e343269d260a4fc19ccac4
+2025-10-01 16:00:18,269 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long: Job OK (pocketledger.local||scheduled_job||4smnd99177)
+2025-10-01 16:00:18,269 Result is kept for 600 seconds
+2025-10-01 16:00:18,279 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.model.utils.user_settings.sync_user_settings', 'schedu..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') (pocketledger.local||scheduled_job||4smjb1ri4u)
+2025-10-01 16:00:19,378 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.model.utils.user_settings.sync_user_settings', 'schedu..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') job in 0:00:01.091270s on worker 80e3ea9ce3e343269d260a4fc19ccac4
+2025-10-01 16:00:19,378 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long: Job OK (pocketledger.local||scheduled_job||4smjb1ri4u)
+2025-10-01 16:00:19,379 Result is kept for 600 seconds
+2025-10-01 16:00:19,392 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.desk.utils.delete_old_exported_report_files', 'schedul..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') (pocketledger.local||scheduled_job||4smketj335)
+2025-10-01 16:00:20,356 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.desk.utils.delete_old_exported_report_files', 'schedul..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') job in 0:00:00.955405s on worker 80e3ea9ce3e343269d260a4fc19ccac4
+2025-10-01 16:00:20,356 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long: Job OK (pocketledger.local||scheduled_job||4smketj335)
+2025-10-01 16:00:20,356 Result is kept for 600 seconds
+2025-10-01 16:00:20,368 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.twofactor.delete_all_barcodes_for_users', 'scheduled_j..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') (pocketledger.local||scheduled_job||4sm0knl9g1)
+2025-10-01 16:00:21,358 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.twofactor.delete_all_barcodes_for_users', 'scheduled_j..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') job in 0:00:00.982583s on worker 80e3ea9ce3e343269d260a4fc19ccac4
+2025-10-01 16:00:21,358 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long: Job OK (pocketledger.local||scheduled_job||4sm0knl9g1)
+2025-10-01 16:00:21,358 Result is kept for 600 seconds
+2025-10-01 16:00:21,369 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.desk.page.backups.backups.delete_downloadable_backups'..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') (pocketledger.local||scheduled_job||4smnrrplj9)
+2025-10-01 16:00:22,316 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.desk.page.backups.backups.delete_downloadable_backups'..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') job in 0:00:00.938731s on worker 80e3ea9ce3e343269d260a4fc19ccac4
+2025-10-01 16:00:22,316 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long: Job OK (pocketledger.local||scheduled_job||4smnrrplj9)
+2025-10-01 16:00:22,316 Result is kept for 600 seconds
+2025-10-01 16:04:00,924 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.queue.retry_sending_emails', 'scheduled_job_type..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') (pocketledger.local||scheduled_job||4smnj1jm30)
+2025-10-01 16:04:01,765 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.queue.retry_sending_emails', 'scheduled_job_type..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') job in 0:00:00.832489s on worker 80e3ea9ce3e343269d260a4fc19ccac4
+2025-10-01 16:04:01,765 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (pocketledger.local||scheduled_job||4smnj1jm30)
+2025-10-01 16:04:01,765 Result is kept for 600 seconds
+2025-10-01 16:04:01,776 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.queue.flush', 'scheduled_job_type': '4smhacknbp'..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') (pocketledger.local||scheduled_job||4smhacknbp)
+2025-10-01 16:04:02,652 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.queue.flush', 'scheduled_job_type': '4smhacknbp'..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') job in 0:00:00.868249s on worker 80e3ea9ce3e343269d260a4fc19ccac4
+2025-10-01 16:04:02,652 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (pocketledger.local||scheduled_job||4smhacknbp)
+2025-10-01 16:04:02,652 Result is kept for 600 seconds
+2025-10-01 16:04:02,664 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.integrations.doctype.google_calendar.google_calendar.s..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') (pocketledger.local||scheduled_job||4sm65kk07u)
+2025-10-01 16:04:03,630 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.integrations.doctype.google_calendar.google_calendar.s..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') job in 0:00:00.958455s on worker 80e3ea9ce3e343269d260a4fc19ccac4
+2025-10-01 16:04:03,630 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (pocketledger.local||scheduled_job||4sm65kk07u)
+2025-10-01 16:04:03,630 Result is kept for 600 seconds
+2025-10-01 16:04:03,642 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.monitor.flush', 'scheduled_job_type': '4smb54qgpu'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') (pocketledger.local||scheduled_job||4smb54qgpu)
+2025-10-01 16:04:04,466 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.monitor.flush', 'scheduled_job_type': '4smb54qgpu'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') job in 0:00:00.816528s on worker 80e3ea9ce3e343269d260a4fc19ccac4
+2025-10-01 16:04:04,467 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (pocketledger.local||scheduled_job||4smb54qgpu)
+2025-10-01 16:04:04,467 Result is kept for 600 seconds
+2025-10-01 16:04:35,762 Worker 80e3ea9ce3e343269d260a4fc19ccac4 [PID 115984]: warm shut down requested
+2025-10-01 16:04:35,764 Unsubscribing from channel rq:pubsub:80e3ea9ce3e343269d260a4fc19ccac4
+2025-10-01 16:04:51,715 Worker rq:worker:510c46fe6c424a1fb610060212f04059 started with PID 165716, version 2.4.0
+2025-10-01 16:04:51,716 Subscribing to channel rq:pubsub:510c46fe6c424a1fb610060212f04059
+2025-10-01 16:04:51,717 *** Listening on home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short, home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default, home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long...
+2025-10-01 16:04:51,717 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short
+2025-10-01 16:04:51,719 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default
+2025-10-01 16:04:51,721 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long
+2025-10-01 16:08:00,726 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.monitor.flush', 'scheduled_job_type': '4smb54qgpu'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') (pocketledger.local||scheduled_job||4smb54qgpu)
+2025-10-01 16:08:01,634 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.monitor.flush', 'scheduled_job_type': '4smb54qgpu'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') job in 0:00:00.865944s on worker 510c46fe6c424a1fb610060212f04059
+2025-10-01 16:08:01,634 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (pocketledger.local||scheduled_job||4smb54qgpu)
+2025-10-01 16:08:01,634 Result is kept for 600 seconds
+2025-10-01 16:08:01,646 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.doctype.notification.notification.trigger_offset..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') (pocketledger.local||scheduled_job||4sme556egq)
+2025-10-01 16:08:02,467 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.doctype.notification.notification.trigger_offset..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') job in 0:00:00.813567s on worker 510c46fe6c424a1fb610060212f04059
+2025-10-01 16:08:02,468 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (pocketledger.local||scheduled_job||4sme556egq)
+2025-10-01 16:08:02,468 Result is kept for 600 seconds
+2025-10-01 16:08:02,478 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.queue.retry_sending_emails', 'scheduled_job_type..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') (pocketledger.local||scheduled_job||4smnj1jm30)
+2025-10-01 16:08:03,311 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.queue.retry_sending_emails', 'scheduled_job_type..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') job in 0:00:00.826190s on worker 510c46fe6c424a1fb610060212f04059
+2025-10-01 16:08:03,312 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (pocketledger.local||scheduled_job||4smnj1jm30)
+2025-10-01 16:08:03,312 Result is kept for 600 seconds
+2025-10-01 16:08:03,322 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.integrations.doctype.google_calendar.google_calendar.s..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') (pocketledger.local||scheduled_job||4sm65kk07u)
+2025-10-01 16:08:04,278 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.integrations.doctype.google_calendar.google_calendar.s..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') job in 0:00:00.948781s on worker 510c46fe6c424a1fb610060212f04059
+2025-10-01 16:08:04,278 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (pocketledger.local||scheduled_job||4sm65kk07u)
+2025-10-01 16:08:04,278 Result is kept for 600 seconds
+2025-10-01 16:08:04,288 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.queue.flush', 'scheduled_job_type': '4smhacknbp'..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') (pocketledger.local||scheduled_job||4smhacknbp)
+2025-10-01 16:08:05,122 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.queue.flush', 'scheduled_job_type': '4smhacknbp'..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='pocketledger.local', user='Administrator') job in 0:00:00.826543s on worker 510c46fe6c424a1fb610060212f04059
+2025-10-01 16:08:05,123 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (pocketledger.local||scheduled_job||4smhacknbp)
+2025-10-01 16:08:05,123 Result is kept for 600 seconds
+2025-10-01 16:08:47,971 Worker 510c46fe6c424a1fb610060212f04059 [PID 165716]: warm shut down requested
+2025-10-01 16:08:47,974 Unsubscribing from channel rq:pubsub:510c46fe6c424a1fb610060212f04059
+2025-10-01 16:17:53,054 Worker rq:worker:672dad975ff7405594c75fc68837b642 started with PID 172182, version 2.4.0
+2025-10-01 16:17:53,054 Subscribing to channel rq:pubsub:672dad975ff7405594c75fc68837b642
+2025-10-01 16:17:53,055 *** Listening on home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short, home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default, home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long...
+2025-10-01 16:17:53,056 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short
+2025-10-01 16:17:53,059 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default
+2025-10-01 16:17:53,061 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long
+2025-10-01 16:19:07,881 Worker 672dad975ff7405594c75fc68837b642 [PID 172182]: warm shut down requested
+Traceback (most recent call last):
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/lib/python3.13/site-packages/redis/connection.py", line 644, in read_response
+    response = self._parser.read_response(disable_decoding=disable_decoding)
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/lib/python3.13/site-packages/redis/_parsers/hiredis.py", line 158, in read_response
+    self.read_from_socket()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/lib/python3.13/site-packages/redis/_parsers/hiredis.py", line 108, in read_from_socket
+    bufflen = self._sock.recv_into(self._buffer)
+ConnectionResetError: [Errno 104] Connection reset by peer
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/utils/bench_helper.py", line 48, in invoke
+    return super().invoke(ctx)
+           ~~~~~~~~~~~~~~^^^^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/lib/python3.13/site-packages/click/core.py", line 1830, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+                           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/lib/python3.13/site-packages/click/core.py", line 1226, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/lib/python3.13/site-packages/click/core.py", line 794, in invoke
+    return callback(*args, **kwargs)
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/commands/scheduler.py", line 206, in start_worker
+    start_worker(
+    ~~~~~~~~~~~~^
+    	queue,
+     ^^^^^^
+    ...<4 lines>...
+    	strategy=strategy,
+     ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/utils/background_jobs.py", line 352, in start_worker
+    worker.work(
+    ~~~~~~~~~~~^
+    	logging_level=logging_level,
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    	with_scheduler=False,
+     ^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/lib/python3.13/site-packages/rq/worker.py", line 646, in work
+    self.teardown()
+    ~~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/lib/python3.13/site-packages/rq/worker.py", line 1147, in teardown
+    self.register_death()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/lib/python3.13/site-packages/rq/worker.py", line 894, in register_death
+    p.execute()
+    ~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/lib/python3.13/site-packages/redis/client.py", line 1607, in execute
+    conn = self.connection_pool.get_connection()
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/lib/python3.13/site-packages/redis/utils.py", line 191, in wrapper
+    return func(*args, **kwargs)
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/lib/python3.13/site-packages/redis/connection.py", line 1530, in get_connection
+    connection.connect()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/lib/python3.13/site-packages/redis/connection.py", line 379, in connect
+    self.connect_check_health(check_health=True)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/lib/python3.13/site-packages/redis/connection.py", line 397, in connect_check_health
+    self.on_connect_check_health(check_health=check_health)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/lib/python3.13/site-packages/redis/connection.py", line 517, in on_connect_check_health
+    self.read_response()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/lib/python3.13/site-packages/redis/connection.py", line 652, in read_response
+    raise ConnectionError(f"Error while reading from {host_error} : {e.args}")
+redis.exceptions.ConnectionError: Error while reading from 127.0.0.1:11000 : (104, 'Connection reset by peer')
+
+Error while reading from 127.0.0.1:11000 : (104, 'Connection reset by peer')
+2025-10-01 16:19:10,852 Worker rq:worker:17012eb50f5141d9b19e34629cb04a48 started with PID 172822, version 2.4.0
+2025-10-01 16:19:10,852 Subscribing to channel rq:pubsub:17012eb50f5141d9b19e34629cb04a48
+2025-10-01 16:19:10,854 *** Listening on home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short, home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default, home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long...
+2025-10-01 16:19:10,855 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short
+2025-10-01 16:19:10,857 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default
+2025-10-01 16:19:10,859 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long
+2025-10-01 16:19:12,533 Worker 17012eb50f5141d9b19e34629cb04a48 [PID 172822]: warm shut down requested
+2025-10-01 16:19:12,542 Unsubscribing from channel rq:pubsub:17012eb50f5141d9b19e34629cb04a48
+2025-10-01 16:19:32,641 Worker rq:worker:a349b9e6f4674014a8c4972db430dc74 started with PID 173079, version 2.4.0
+2025-10-01 16:19:32,641 Subscribing to channel rq:pubsub:a349b9e6f4674014a8c4972db430dc74
+2025-10-01 16:19:32,643 *** Listening on home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short, home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default, home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long...
+2025-10-01 16:19:32,644 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short
+2025-10-01 16:19:32,646 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default
+2025-10-01 16:19:32,648 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long
+2025-10-01 16:20:47,024 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.user.user.create_contact', kwargs={'user': <User: doctype=User ricksonenock@gmail.com>, 'ignore_mandatory': T..., method='frappe.core.doctype.user.user.create_contact', site='ecosteam.local', user='Administrator') (ecosteam.local||c4363025-88fb-43a0-855d-4bd542b35e86)
+2025-10-01 16:20:48,938 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.user.user.create_contact', kwargs={'user': <User: doctype=User ricksonenock@gmail.com>, 'ignore_mandatory': T..., method='frappe.core.doctype.user.user.create_contact', site='ecosteam.local', user='Administrator') job in 0:00:01.522422s on worker a349b9e6f4674014a8c4972db430dc74
+2025-10-01 16:20:48,938 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (ecosteam.local||c4363025-88fb-43a0-855d-4bd542b35e86)
+2025-10-01 16:20:48,938 Result is kept for 600 seconds
+2025-10-01 16:20:48,964 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.user.user.update_gravatar', kwargs={'name': 'ricksonenock@gmail.com'}, method='frappe.core.doctype.user.user.update_gravatar', site='ecosteam.local', user='Administrator') (ecosteam.local||891fcf8d-f931-47be-9d65-4070abd35d35)
+2025-10-01 16:20:49,692 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.user.user.update_gravatar', kwargs={'name': 'ricksonenock@gmail.com'}, method='frappe.core.doctype.user.user.update_gravatar', site='ecosteam.local', user='Administrator') job in 0:00:00.712283s on worker a349b9e6f4674014a8c4972db430dc74
+2025-10-01 16:20:49,692 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (ecosteam.local||891fcf8d-f931-47be-9d65-4070abd35d35)
+2025-10-01 16:20:49,692 Result is kept for 600 seconds
+2025-10-01 16:23:40,333 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.user.user.create_contact', kwargs={'user': <User: doctype=User ricksonenock@gmail.com>, 'ignore_mandatory': T..., method='frappe.core.doctype.user.user.create_contact', site='pocketledger.local', user='ricksonenock@gmail.com') (pocketledger.local||89d5a811-c29f-4541-a2fd-4fb4f28b544e)
+2025-10-01 16:23:41,968 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.user.user.create_contact', kwargs={'user': <User: doctype=User ricksonenock@gmail.com>, 'ignore_mandatory': T..., method='frappe.core.doctype.user.user.create_contact', site='pocketledger.local', user='ricksonenock@gmail.com') job in 0:00:01.300013s on worker a349b9e6f4674014a8c4972db430dc74
+2025-10-01 16:23:41,968 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (pocketledger.local||89d5a811-c29f-4541-a2fd-4fb4f28b544e)
+2025-10-01 16:23:41,968 Result is kept for 600 seconds
+2025-10-01 16:23:41,981 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.user.user.update_gravatar', kwargs={'name': 'ricksonenock@gmail.com'}, method='frappe.core.doctype.user.user.update_gravatar', site='pocketledger.local', user='ricksonenock@gmail.com') (pocketledger.local||ac6f797b-b2df-4ae6-9ead-c67943250d5e)
+2025-10-01 16:23:42,812 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.user.user.update_gravatar', kwargs={'name': 'ricksonenock@gmail.com'}, method='frappe.core.doctype.user.user.update_gravatar', site='pocketledger.local', user='ricksonenock@gmail.com') job in 0:00:00.821033s on worker a349b9e6f4674014a8c4972db430dc74
+2025-10-01 16:23:42,813 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (pocketledger.local||ac6f797b-b2df-4ae6-9ead-c67943250d5e)
+2025-10-01 16:23:42,813 Result is kept for 600 seconds
+2025-10-01 16:24:08,831 Worker a349b9e6f4674014a8c4972db430dc74 [PID 173079]: warm shut down requested
+2025-10-01 16:24:08,837 Unsubscribing from channel rq:pubsub:a349b9e6f4674014a8c4972db430dc74
+2025-10-01 16:27:00,291 Worker rq:worker:1c619fc33eae4f9b9f9d032168f9869e started with PID 176411, version 2.4.0
+2025-10-01 16:27:00,291 Subscribing to channel rq:pubsub:1c619fc33eae4f9b9f9d032168f9869e
+2025-10-01 16:27:00,292 *** Listening on home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short, home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default, home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long...
+2025-10-01 16:27:00,293 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short
+2025-10-01 16:27:00,295 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default
+2025-10-01 16:27:00,298 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long
+2025-10-01 16:28:01,536 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.user.user.create_contact', kwargs={'user': <User: doctype=User ricksonenock@gmail.com>, 'ignore_mandatory': T..., method='frappe.core.doctype.user.user.create_contact', site='ecosteam.local', user='Administrator') (ecosteam.local||a3b96362-3fd9-4bc9-a78c-5267435cf31a)
+2025-10-01 16:28:03,206 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.user.user.create_contact', kwargs={'user': <User: doctype=User ricksonenock@gmail.com>, 'ignore_mandatory': T..., method='frappe.core.doctype.user.user.create_contact', site='ecosteam.local', user='Administrator') job in 0:00:01.292644s on worker 1c619fc33eae4f9b9f9d032168f9869e
+2025-10-01 16:28:03,206 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (ecosteam.local||a3b96362-3fd9-4bc9-a78c-5267435cf31a)
+2025-10-01 16:28:03,206 Result is kept for 600 seconds
+2025-10-01 16:28:03,218 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.user.user.update_gravatar', kwargs={'name': 'ricksonenock@gmail.com'}, method='frappe.core.doctype.user.user.update_gravatar', site='ecosteam.local', user='Administrator') (ecosteam.local||78e5d8fc-0c97-4b63-803a-e4aa45df52c1)
+2025-10-01 16:28:04,131 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.user.user.update_gravatar', kwargs={'name': 'ricksonenock@gmail.com'}, method='frappe.core.doctype.user.user.update_gravatar', site='ecosteam.local', user='Administrator') job in 0:00:00.904750s on worker 1c619fc33eae4f9b9f9d032168f9869e
+2025-10-01 16:28:04,131 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (ecosteam.local||78e5d8fc-0c97-4b63-803a-e4aa45df52c1)
+2025-10-01 16:28:04,131 Result is kept for 600 seconds
+2025-10-01 16:28:12,200 Worker 1c619fc33eae4f9b9f9d032168f9869e [PID 176411]: warm shut down requested
+2025-10-01 16:28:12,209 Unsubscribing from channel rq:pubsub:1c619fc33eae4f9b9f9d032168f9869e
+2025-10-01 16:28:15,641 Worker rq:worker:5585d41f4dff484181b447f5eace5585 started with PID 177076, version 2.4.0
+2025-10-01 16:28:15,641 Subscribing to channel rq:pubsub:5585d41f4dff484181b447f5eace5585
+2025-10-01 16:28:15,642 *** Listening on home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short, home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default, home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long...
+2025-10-01 16:28:15,643 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short
+2025-10-01 16:28:15,645 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default
+2025-10-01 16:28:15,647 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long
+2025-10-01 16:28:58,615 Worker 5585d41f4dff484181b447f5eace5585 [PID 177076]: warm shut down requested
+2025-10-01 16:28:58,619 Unsubscribing from channel rq:pubsub:5585d41f4dff484181b447f5eace5585
+2025-10-01 16:33:15,398 Worker rq:worker:ffa57c317b0d48a698519a41f3328216 started with PID 179213, version 2.4.0
+2025-10-01 16:33:15,398 Subscribing to channel rq:pubsub:ffa57c317b0d48a698519a41f3328216
+2025-10-01 16:33:15,400 *** Listening on home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short, home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default, home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long...
+2025-10-01 16:33:15,401 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short
+2025-10-01 16:33:15,404 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default
+2025-10-01 16:33:15,406 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long
+2025-10-01 16:33:44,399 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.user.user.create_contact', kwargs={'user': <User: doctype=User ricksonenock@gmail.com>, 'ignore_mandatory': T..., method='frappe.core.doctype.user.user.create_contact', site='pocketledger.local', user='Administrator') (pocketledger.local||13a77902-22e6-4a1a-a2ae-6f3ede9ca1d1)
+2025-10-01 16:33:46,130 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.user.user.create_contact', kwargs={'user': <User: doctype=User ricksonenock@gmail.com>, 'ignore_mandatory': T..., method='frappe.core.doctype.user.user.create_contact', site='pocketledger.local', user='Administrator') job in 0:00:01.273882s on worker ffa57c317b0d48a698519a41f3328216
+2025-10-01 16:33:46,130 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (pocketledger.local||13a77902-22e6-4a1a-a2ae-6f3ede9ca1d1)
+2025-10-01 16:33:46,130 Result is kept for 600 seconds
+2025-10-01 16:33:46,143 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.user.user.update_gravatar', kwargs={'name': 'ricksonenock@gmail.com'}, method='frappe.core.doctype.user.user.update_gravatar', site='pocketledger.local', user='Administrator') (pocketledger.local||3d86b2d2-9080-4005-bea0-1491825f1a3b)
+2025-10-01 16:33:46,880 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.user.user.update_gravatar', kwargs={'name': 'ricksonenock@gmail.com'}, method='frappe.core.doctype.user.user.update_gravatar', site='pocketledger.local', user='Administrator') job in 0:00:00.726557s on worker ffa57c317b0d48a698519a41f3328216
+2025-10-01 16:33:46,880 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (pocketledger.local||3d86b2d2-9080-4005-bea0-1491825f1a3b)
+2025-10-01 16:33:46,880 Result is kept for 600 seconds
+2025-10-01 16:38:14,613 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.user.user.create_contact', kwargs={'user': <User: doctype=User ricksonenock@gmail.com>, 'ignore_mandatory': T..., method='frappe.core.doctype.user.user.create_contact', site='pocketledger.local', user='ricksonenock@gmail.com') (pocketledger.local||69c5a033-2cff-4489-8bce-45ed2ed771a6)
+2025-10-01 16:38:16,194 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.user.user.create_contact', kwargs={'user': <User: doctype=User ricksonenock@gmail.com>, 'ignore_mandatory': T..., method='frappe.core.doctype.user.user.create_contact', site='pocketledger.local', user='ricksonenock@gmail.com') job in 0:00:01.232585s on worker ffa57c317b0d48a698519a41f3328216
+2025-10-01 16:38:16,194 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (pocketledger.local||69c5a033-2cff-4489-8bce-45ed2ed771a6)
+2025-10-01 16:38:16,195 Result is kept for 600 seconds
+2025-10-01 16:38:16,207 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.user.user.update_gravatar', kwargs={'name': 'ricksonenock@gmail.com'}, method='frappe.core.doctype.user.user.update_gravatar', site='pocketledger.local', user='ricksonenock@gmail.com') (pocketledger.local||d9f3b1df-6bb0-4bd6-b1b6-53f86a3ea3d5)
+2025-10-01 16:38:16,999 Successfully completed frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.user.user.update_gravatar', kwargs={'name': 'ricksonenock@gmail.com'}, method='frappe.core.doctype.user.user.update_gravatar', site='pocketledger.local', user='ricksonenock@gmail.com') job in 0:00:00.782338s on worker ffa57c317b0d48a698519a41f3328216
+2025-10-01 16:38:17,000 home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default: Job OK (pocketledger.local||d9f3b1df-6bb0-4bd6-b1b6-53f86a3ea3d5)
+2025-10-01 16:38:17,000 Result is kept for 600 seconds
+2025-10-01 16:45:02,054 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short
+2025-10-01 16:45:02,059 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default
+2025-10-01 16:45:02,064 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long
+2025-10-01 16:48:49,442 Worker ffa57c317b0d48a698519a41f3328216 [PID 179213]: warm shut down requested
+2025-10-01 16:48:49,452 Unsubscribing from channel rq:pubsub:ffa57c317b0d48a698519a41f3328216
+2025-10-01 16:50:07,711 Worker rq:worker:adde971c6c064079b93dac2a9a102ccd started with PID 186719, version 2.4.0
+2025-10-01 16:50:07,711 Subscribing to channel rq:pubsub:adde971c6c064079b93dac2a9a102ccd
+2025-10-01 16:50:07,712 *** Listening on home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short, home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default, home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long...
+2025-10-01 16:50:07,713 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:short
+2025-10-01 16:50:07,715 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:default
+2025-10-01 16:50:07,717 Cleaning registries for queue: home-ricksy-Documents-FRAPPER_PROJECTS-my-bench:long

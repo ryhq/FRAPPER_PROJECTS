@@ -1,0 +1,97 @@
+2025-10-01 11:22:41,536 DEBUG cd my-bench && python3 -m venv env
+2025-10-01 11:22:45,248 DEBUG cd my-bench && /home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/bin/python -m pip install --quiet --upgrade pip
+2025-10-01 11:22:51,844 DEBUG cd my-bench && /home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/bin/python -m pip install --quiet wheel
+2025-10-01 11:22:53,190 LOG Getting frappe
+2025-10-01 11:22:53,190 DEBUG cd my-bench/apps && git clone https://github.com/frappe/frappe.git  --depth 1 --origin upstream
+2025-10-01 11:23:02,314 LOG Installing frappe
+2025-10-01 11:23:02,317 DEBUG cd /home/ricksy/Documents/FRAPPER_PROJECTS/my-bench && /home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/bin/python -m pip install --quiet --upgrade -e /home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe 
+2025-10-01 11:24:32,941 DEBUG cd /home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe && yarn install --check-files
+2025-10-01 11:24:40,750 DEBUG cd my-bench && bench build
+2025-10-01 11:24:40,969 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench build
+2025-10-01 11:25:14,389 LOG setting up backups
+2025-10-01 11:25:14,406 LOG backups were set up
+2025-10-01 11:25:14,406 INFO Bench my-bench initialized
+2025-10-01 12:00:02,397 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench --verbose --site all backup
+2025-10-01 12:14:46,161 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench start
+2025-10-01 12:14:46,530 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench schedule
+2025-10-01 12:14:46,541 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench serve --port 8000
+2025-10-01 12:14:46,548 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench worker
+2025-10-01 12:14:46,615 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench watch
+2025-10-01 13:04:55,030 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench new-site pocketledger.local --db-name pocket_ledger --db-user frappeuser --db-password Rick4450 --admin-password admin --no-mariadb-socket
+2025-10-01 13:07:02,404 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench new-site pocketledger.local --db-name pocket_ledger --db-user frappeuser --db-password Rick4450 --admin-password admin --mariadb-user-host-login-scope=%
+2025-10-01 13:07:38,373 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench new-site pocketledger.local --db-name pocket_ledger --db-user frappeuser --db-password Rick4450 --admin-password admin --mariadb-user-host-login-scope=%
+2025-10-01 13:14:32,046 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench new-site pocketledger.local --mariadb-root-username root --mariadb-root-password  --db-name pocket_ledger --db-user frappeuser --db-password Rick4450 --admin-password admin --no-mariadb-socket
+2025-10-01 13:17:19,836 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench new-site pocketledger.local --mariadb-root-username root --mariadb-root-password  --db-name pocket_ledger --db-user frappeuser --db-password Rick4450 --admin-password admin --no-mariadb-socket
+2025-10-01 13:17:44,506 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench new-site pocketledger.local --mariadb-root-username root --mariadb-root-password  --db-name pocket_ledger --db-user frappeuser --db-password Rick4450 --admin-password admin --no-mariadb-socket
+2025-10-01 13:19:12,300 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench new-site pocketledger.local --mariadb-root-username root --mariadb-root-password  --db-name pocket_ledger --db-user frappeuser --db-password Rick4450 --admin-password admin --no-mariadb-socket --force
+2025-10-01 13:21:20,990 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench drop-site pocketledger.local --yes
+2025-10-01 13:21:40,607 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench drop-site pocketledger.local
+2025-10-01 13:26:07,985 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench new-site pocketledger.local --mariadb-root-username root --mariadb-root-password  --db-name pocket_ledger --db-user frappeuser --db-password Rick4450 --admin-password admin --force
+2025-10-01 13:39:24,255 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench start
+2025-10-01 13:39:24,619 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench worker
+2025-10-01 13:39:24,632 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench schedule
+2025-10-01 13:39:24,637 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench watch
+2025-10-01 13:39:24,705 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench serve --port 8000
+2025-10-01 13:46:11,389 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench --site pocketledger.local add-to-hosts
+2025-10-01 13:48:35,527 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench start
+2025-10-01 13:48:35,905 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench watch
+2025-10-01 13:48:35,908 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench serve --port 8000
+2025-10-01 13:48:35,943 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench worker
+2025-10-01 13:48:35,983 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench schedule
+2025-10-01 13:49:36,353 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench start
+2025-10-01 13:49:36,780 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench schedule
+2025-10-01 13:49:36,787 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench watch
+2025-10-01 13:49:36,803 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench serve --port 8000
+2025-10-01 13:49:36,813 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench worker
+2025-10-01 16:04:39,888 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench --site pocketledger.local doctor
+2025-10-01 16:04:50,736 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench start
+2025-10-01 16:04:51,102 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench serve --port 8000
+2025-10-01 16:04:51,114 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench worker
+2025-10-01 16:04:51,180 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench watch
+2025-10-01 16:04:51,196 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench schedule
+2025-10-01 16:13:43,840 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench new-site ecosteam.local  
+2025-10-01 16:14:32,326 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench new-site ecosteam.local --mariadb-root-username root --mariadb-root-password  --db-name pocket_ledger --db-user frappeuser --db-password Rick4450 --admin-password admin --force
+2025-10-01 16:17:36,871 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench --site ecosteam.local add-to-hosts
+2025-10-01 16:17:51,896 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench start
+2025-10-01 16:17:52,265 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench watch
+2025-10-01 16:17:52,269 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench schedule
+2025-10-01 16:17:52,337 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench serve --port 8000
+2025-10-01 16:17:52,352 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench worker
+2025-10-01 16:19:09,765 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench start
+2025-10-01 16:19:10,153 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench schedule
+2025-10-01 16:19:10,208 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench serve --port 8000
+2025-10-01 16:19:10,227 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench watch
+2025-10-01 16:19:10,237 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench worker
+2025-10-01 16:19:31,439 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench start
+2025-10-01 16:19:31,814 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench schedule
+2025-10-01 16:19:31,898 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench serve --port 8000
+2025-10-01 16:19:31,901 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench watch
+2025-10-01 16:19:31,902 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench worker
+2025-10-01 16:25:03,614 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench drop-site ecosteam.local
+2025-10-01 16:25:55,132 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench new-site ecosteam.local --mariadb-root-username root --mariadb-root-password  --db-name eco_steam --db-user frappeuser --db-password Rick4450 --admin-password admin --force
+2025-10-01 16:26:37,738 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench --site ecosteam.local add-to-hosts
+2025-10-01 16:26:59,195 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench start
+2025-10-01 16:26:59,563 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench schedule
+2025-10-01 16:26:59,611 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench serve --port 8000
+2025-10-01 16:26:59,617 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench watch
+2025-10-01 16:26:59,631 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench worker
+2025-10-01 16:28:14,570 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench start
+2025-10-01 16:28:14,941 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench serve --port 8000
+2025-10-01 16:28:14,994 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench worker
+2025-10-01 16:28:15,002 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench schedule
+2025-10-01 16:28:15,028 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench watch
+2025-10-01 16:29:09,086 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench drop-site pocketledger.local
+2025-10-01 16:29:22,766 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench drop-site pocketledger.local --force
+2025-10-01 16:29:34,981 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench drop-site pocketledger.local --force
+2025-10-01 16:32:14,666 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench new-site pocketledger.local --mariadb-root-username root --mariadb-root-password  --db-name pocket_ledger --db-user frappeuser --db-password Rick4450 --admin-password admin --force
+2025-10-01 16:33:06,287 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench --site pocketledger.local add-to-hosts
+2025-10-01 16:33:14,346 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench start
+2025-10-01 16:33:14,721 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench serve --port 8000
+2025-10-01 16:33:14,733 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench schedule
+2025-10-01 16:33:14,789 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench worker
+2025-10-01 16:33:14,803 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench watch
+2025-10-01 16:50:06,589 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench start
+2025-10-01 16:50:06,965 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench serve --port 8000
+2025-10-01 16:50:07,006 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench watch
+2025-10-01 16:50:07,042 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench worker
+2025-10-01 16:50:07,046 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench schedule
