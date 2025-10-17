@@ -1,0 +1,63 @@
+2025-10-16 18:14:03,180 ERROR frappe New Exception collected in error log
+Site: bestsecurity.local
+Form Dict: {'emails': 'ricksonenock@gmail.com', 'roles': ['Agent'], 'redirect_to_path': '/helpdesk', 'app_name': 'helpdesk', 'cmd': 'frappe.core.api.user_invitation.invite_by_email'}
+2025-10-16 18:20:02,991 ERROR frappe New Exception collected in error log
+Site: bestsecurity.local
+Form Dict: {'emails': 'fabyricksy@gmail.com', 'roles': ['Agent', 'Agent Manager', 'System Manager'], 'redirect_to_path': '/helpdesk', 'app_name': 'helpdesk', 'cmd': 'frappe.core.api.user_invitation.invite_by_email'}
+2025-10-16 18:20:33,528 ERROR frappe New Exception collected in error log
+Site: bestsecurity.local
+Form Dict: {'emails': 'fabyricksy@gmail.com', 'roles': ['Agent', 'Agent Manager', 'System Manager'], 'redirect_to_path': '/helpdesk', 'app_name': 'helpdesk', 'cmd': 'frappe.core.api.user_invitation.invite_by_email'}
+2025-10-16 18:21:11,135 ERROR frappe New Exception collected in error log
+Site: bestsecurity.local
+Form Dict: {'emails': 'fabyricksy@gmail.com', 'roles': ['Agent', 'Agent Manager', 'System Manager'], 'redirect_to_path': '/helpdesk', 'app_name': 'helpdesk', 'cmd': 'frappe.core.api.user_invitation.invite_by_email'}
+2025-10-16 18:22:36,665 ERROR frappe New Exception collected in error log
+Site: bestsecurity.local
+Form Dict: {'emails': 'fabyricksy@gmail.com', 'roles': ['Agent', 'Agent Manager', 'System Manager'], 'redirect_to_path': '/helpdesk', 'app_name': 'helpdesk', 'cmd': 'frappe.core.api.user_invitation.invite_by_email'}
+2025-10-17 13:13:13,618 ERROR frappe New Exception collected in error log
+Site: bestsecurity.local
+Form Dict: {'query': 'Firewall Intrusion Alert — Multiple Failed Login Attempts Detected', 'cmd': 'helpdesk.api.article.search'}
+2025-10-17 13:13:26,352 ERROR frappe New Exception collected in error log
+Site: bestsecurity.local
+Form Dict: {'query': 'Firewall Intrusion Alert — Multiple Failed Login Attempts Detected', 'cmd': 'helpdesk.api.article.search'}
+2025-10-17 13:13:36,603 ERROR frappe New Exception collected in error log
+Site: bestsecurity.local
+Form Dict: {'query': 'Firewall Intrusion Alert — Multiple Failed Login Attempts Detected', 'cmd': 'helpdesk.api.article.search'}
+2025-10-17 13:13:40,555 ERROR frappe New Exception collected in error log
+Site: bestsecurity.local
+Form Dict: {'query': 'Firewall Intrusion Alert', 'cmd': 'helpdesk.api.article.search'}
+2025-10-17 13:13:45,782 ERROR frappe New Exception collected in error log
+Site: bestsecurity.local
+Form Dict: {'query': 'Firewall Intrusion Alert', 'cmd': 'helpdesk.api.article.search'}
+2025-10-17 13:14:03,204 ERROR frappe New Exception collected in error log
+Site: bestsecurity.local
+Form Dict: {'query': 'Firewall Intrusion Alert', 'cmd': 'helpdesk.api.article.search'}
+2025-10-17 13:36:21,238 ERROR frappe New Exception collected in error log
+Site: bestsecurity.local
+Form Dict: {'email_account': 'RICKSON ENOCK', 'cmd': 'frappe.email.doctype.email_account.email_account.pull_emails'}
+2025-10-17 13:39:08,542 ERROR frappe New Exception collected in error log
+Site: bestsecurity.local
+Form Dict: {'email_account': 'RICKSON ENOCK', 'cmd': 'frappe.email.doctype.email_account.email_account.pull_emails'}
+2025-10-17 13:39:48,618 ERROR frappe New Exception collected in error log
+Site: bestsecurity.local
+Form Dict: {'query': 'Firewall Intrusion Alert — Multiple Failed Login Attempts Detected', 'cmd': 'helpdesk.api.article.search'}
+2025-10-17 13:41:31,167 ERROR frappe New Exception collected in error log
+Site: bestsecurity.local
+Form Dict: {'query': 'Allow anyone to create tickets', 'cmd': 'helpdesk.search.search'}
+2025-10-17 13:41:35,747 ERROR frappe New Exception collected in error log
+Site: bestsecurity.local
+Form Dict: {'query': 'Allow anyone to create ', 'cmd': 'helpdesk.search.search'}
+2025-10-17 13:41:36,118 ERROR frappe New Exception collected in error log
+Site: bestsecurity.local
+Form Dict: {'query': 'Allow anyone to ', 'cmd': 'helpdesk.search.search'}
+2025-10-17 13:41:36,619 ERROR frappe New Exception collected in error log
+Site: bestsecurity.local
+Form Dict: {'query': 'Allow anyone ', 'cmd': 'helpdesk.search.search'}
+2025-10-17 14:50:28,400 ERROR frappe New Exception collected in error log
+Site: bestsecurity.local
+Form Dict: {'dashboard_type': 'trend', 'filters': {'period': '2025-09-17,2025-10-17', 'agent': None, 'team': None}, 'cmd': 'helpdesk.api.dashboard.get_dashboard_data'}
+2025-10-17 14:50:28,401 ERROR frappe New Exception collected in error log
+Site: bestsecurity.local
+Form Dict: {'dashboard_type': 'number_card', 'filters': {'period': '2025-09-17,2025-10-17', 'agent': None, 'team': None}, 'cmd': 'helpdesk.api.dashboard.get_dashboard_data'}
+2025-10-17 15:26:56,342 ERROR frappe New Exception collected in error log
+Site: bestsecurity.local
+Form Dict: {'email_account': 'RICKSON ENOCK', 'cmd': 'frappe.email.doctype.email_account.email_account.pull_emails'}

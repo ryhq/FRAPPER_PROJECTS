@@ -1,0 +1,105 @@
+2025-10-16 15:57:59,510 WARNING database DDL Query made to DB:
+CREATE USER IF NOT EXISTS 'frappeuser'@'localhost' IDENTIFIED BY 'Rick4450'
+2025-10-16 15:57:59,511 WARNING database DDL Query made to DB:
+DROP DATABASE IF EXISTS `best_security`
+2025-10-16 15:57:59,512 WARNING database DDL Query made to DB:
+CREATE DATABASE `best_security` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci
+2025-10-16 15:57:59,852 WARNING database DDL Query made to DB:
+create table if not exists `__Auth` (
+				`doctype` VARCHAR(140) NOT NULL,
+				`name` VARCHAR(255) NOT NULL,
+				`fieldname` VARCHAR(140) NOT NULL,
+				`password` TEXT NOT NULL,
+				`encrypted` TINYINT NOT NULL DEFAULT 0,
+				PRIMARY KEY (`doctype`, `name`, `fieldname`)
+			) ENGINE=InnoDB ROW_FORMAT=DYNAMIC CHARACTER SET=utf8mb4 COLLATE=utf8mb4_unicode_ci
+2025-10-16 15:57:59,862 WARNING database DDL Query made to DB:
+create table __global_search(
+				doctype varchar(100),
+				name varchar(140),
+				title varchar(140),
+				content text,
+				fulltext(content),
+				route varchar(140),
+				published TINYINT not null default 0,
+				unique `doctype_name` (doctype, name))
+				COLLATE=utf8mb4_unicode_ci
+				ENGINE=MyISAM
+				CHARACTER SET=utf8mb4
+2025-10-16 15:57:59,873 WARNING database DDL Query made to DB:
+create table if not exists __UserSettings (
+			`user` VARCHAR(180) NOT NULL,
+			`doctype` VARCHAR(180) NOT NULL,
+			`data` TEXT,
+			UNIQUE(user, doctype)
+			) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci
+2025-10-16 16:05:20,396 WARNING database DDL Query made to DB:
+CREATE USER IF NOT EXISTS 'frappeuser'@'localhost' IDENTIFIED BY 'Rick4450'
+2025-10-16 16:05:20,409 WARNING database DDL Query made to DB:
+DROP DATABASE IF EXISTS `best_security`
+2025-10-16 16:05:20,411 WARNING database DDL Query made to DB:
+CREATE DATABASE `best_security` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci
+2025-10-16 16:05:20,765 WARNING database DDL Query made to DB:
+create table if not exists `__Auth` (
+				`doctype` VARCHAR(140) NOT NULL,
+				`name` VARCHAR(255) NOT NULL,
+				`fieldname` VARCHAR(140) NOT NULL,
+				`password` TEXT NOT NULL,
+				`encrypted` TINYINT NOT NULL DEFAULT 0,
+				PRIMARY KEY (`doctype`, `name`, `fieldname`)
+			) ENGINE=InnoDB ROW_FORMAT=DYNAMIC CHARACTER SET=utf8mb4 COLLATE=utf8mb4_unicode_ci
+2025-10-16 16:05:20,777 WARNING database DDL Query made to DB:
+create table __global_search(
+				doctype varchar(100),
+				name varchar(140),
+				title varchar(140),
+				content text,
+				fulltext(content),
+				route varchar(140),
+				published TINYINT not null default 0,
+				unique `doctype_name` (doctype, name))
+				COLLATE=utf8mb4_unicode_ci
+				ENGINE=MyISAM
+				CHARACTER SET=utf8mb4
+2025-10-16 16:05:20,788 WARNING database DDL Query made to DB:
+create table if not exists __UserSettings (
+			`user` VARCHAR(180) NOT NULL,
+			`doctype` VARCHAR(180) NOT NULL,
+			`data` TEXT,
+			UNIQUE(user, doctype)
+			) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci
+2025-10-16 16:13:31,352 WARNING database DDL Query made to DB:
+CREATE USER IF NOT EXISTS 'frappeuser'@'localhost' IDENTIFIED BY 'Rick4450'
+2025-10-16 16:13:31,436 WARNING database DDL Query made to DB:
+DROP DATABASE IF EXISTS `best_security`
+2025-10-16 16:13:31,438 WARNING database DDL Query made to DB:
+CREATE DATABASE `best_security` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci
+2025-10-16 16:13:31,791 WARNING database DDL Query made to DB:
+create table if not exists `__Auth` (
+				`doctype` VARCHAR(140) NOT NULL,
+				`name` VARCHAR(255) NOT NULL,
+				`fieldname` VARCHAR(140) NOT NULL,
+				`password` TEXT NOT NULL,
+				`encrypted` TINYINT NOT NULL DEFAULT 0,
+				PRIMARY KEY (`doctype`, `name`, `fieldname`)
+			) ENGINE=InnoDB ROW_FORMAT=DYNAMIC CHARACTER SET=utf8mb4 COLLATE=utf8mb4_unicode_ci
+2025-10-16 16:13:31,801 WARNING database DDL Query made to DB:
+create table __global_search(
+				doctype varchar(100),
+				name varchar(140),
+				title varchar(140),
+				content text,
+				fulltext(content),
+				route varchar(140),
+				published TINYINT not null default 0,
+				unique `doctype_name` (doctype, name))
+				COLLATE=utf8mb4_unicode_ci
+				ENGINE=MyISAM
+				CHARACTER SET=utf8mb4
+2025-10-16 16:13:31,812 WARNING database DDL Query made to DB:
+create table if not exists __UserSettings (
+			`user` VARCHAR(180) NOT NULL,
+			`doctype` VARCHAR(180) NOT NULL,
+			`data` TEXT,
+			UNIQUE(user, doctype)
+			) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci

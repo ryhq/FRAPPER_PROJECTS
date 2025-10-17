@@ -57,6 +57,14 @@ For example, you might have two sites:
 
   This separation allows you to update your applications independently while maintaining isolated environments (sites) with their own data and settings.
 
+
+  ## Relationship Between Apps and Sites
+
+  When you install an app using Bench, a specific version of the app becomes globally available in your bench workspace. Every site created within that workspace will use that same version of the app, ensuring consistency across your projects.
+
+  This approach simplifies maintenance since all sites share the common functionality and bug fixes provided by that version of the app. If an update or improvement is released, upgrading the app in the bench will automatically benefit every site that utilizes it.
+
+  In summary, the version of an app is uniform for all sites in your bench, making it easier to manage development, troubleshooting, and enhancements across your Frappe environment.
   ![Frappe Sites and Application Conceptual diagram](./md_image_assets/frappe_sites_and_applications.png)
 
 

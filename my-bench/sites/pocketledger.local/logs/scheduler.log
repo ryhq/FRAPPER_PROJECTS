@@ -1,0 +1,323 @@
+2025-10-01 22:52:00,674 ERROR scheduler Skipped queueing frappe.model.utils.link_count.update_link_count because it was found in queue for pocketledger.local
+2025-10-01 22:52:00,676 ERROR scheduler Skipped queueing frappe.email.queue.retry_sending_emails because it was found in queue for pocketledger.local
+2025-10-01 22:52:00,677 ERROR scheduler Skipped queueing frappe.utils.global_search.sync_global_search because it was found in queue for pocketledger.local
+2025-10-01 22:52:00,679 ERROR scheduler Skipped queueing frappe.search.sqlite_search.build_index_if_not_exists because it was found in queue for pocketledger.local
+2025-10-01 22:52:00,680 ERROR scheduler Skipped queueing frappe.pulse.client.send_queued_events because it was found in queue for pocketledger.local
+2025-10-01 22:52:00,681 ERROR scheduler Skipped queueing frappe.monitor.flush because it was found in queue for pocketledger.local
+2025-10-01 22:52:00,682 ERROR scheduler Skipped queueing frappe.email.doctype.email_account.email_account.pull because it was found in queue for pocketledger.local
+2025-10-01 22:52:00,683 ERROR scheduler Skipped queueing frappe.email.doctype.notification.notification.trigger_offset_alerts because it was found in queue for pocketledger.local
+2025-10-01 22:52:00,684 ERROR scheduler Skipped queueing frappe.automation.doctype.reminder.reminder.send_reminders because it was found in queue for pocketledger.local
+2025-10-01 22:52:00,685 ERROR scheduler Skipped queueing frappe.deferred_insert.save_to_db because it was found in queue for pocketledger.local
+2025-10-01 22:52:00,686 ERROR scheduler Skipped queueing frappe.email.doctype.email_account.email_account.notify_unreplied because it was found in queue for pocketledger.local
+2025-10-01 22:52:00,687 ERROR scheduler Skipped queueing frappe.integrations.doctype.google_calendar.google_calendar.sync because it was found in queue for pocketledger.local
+2025-10-02 17:16:00,965 ERROR scheduler Skipped queueing frappe.email.doctype.notification.notification.trigger_offset_alerts because it was found in queue for pocketledger.local
+2025-10-02 17:20:00,142 ERROR scheduler Skipped queueing frappe.email.doctype.notification.notification.trigger_offset_alerts because it was found in queue for pocketledger.local
+2025-10-02 17:24:00,290 ERROR scheduler Skipped queueing frappe.email.doctype.notification.notification.trigger_offset_alerts because it was found in queue for pocketledger.local
+2025-10-13 17:32:00,444 ERROR scheduler Exception in Enqueue Events for Site pocketledger.local
+Traceback (most recent call last):
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/utils/scheduler.py", line 120, in enqueue_events_for_site
+    enqueue_events()
+    ~~~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/utils/scheduler.py", line 135, in enqueue_events
+    all_jobs = frappe.get_all("Scheduled Job Type", filters={"stopped": 0}, fields="*")
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/__init__.py", line 1385, in get_all
+    return get_list(doctype, *args, **kwargs)
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/__init__.py", line 1360, in get_list
+    return frappe.model.db_query.DatabaseQuery(doctype).execute(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/model/db_query.py", line 210, in execute
+    result = self.build_and_run()
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/model/db_query.py", line 251, in build_and_run
+    return frappe.db.sql(
+           ~~~~~~~~~~~~~^
+    	query,
+     ^^^^^^
+    ...<4 lines>...
+    	run=self.run,
+     ^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/database.py", line 248, in sql
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/database.py", line 146, in connect
+    self.get_connection()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/mariadb/mysqlclient.py", line 109, in get_connection
+    conn = self._get_connection()
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/mariadb/mysqlclient.py", line 114, in _get_connection
+    return self.create_connection()
+           ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/mariadb/mysqlclient.py", line 117, in create_connection
+    return MySQLdb.connect(**self.get_connection_settings())
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/lib/python3.13/site-packages/MySQLdb/__init__.py", line 121, in Connect
+    return Connection(*args, **kwargs)
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/lib/python3.13/site-packages/MySQLdb/connections.py", line 200, in __init__
+    super().__init__(*args, **kwargs2)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+MySQLdb.OperationalError: (1045, "Access denied for user 'frappeuser'@'localhost' (using password: YES)")
+2025-10-13 17:36:00,460 ERROR scheduler Exception in Enqueue Events for Site pocketledger.local
+Traceback (most recent call last):
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/utils/scheduler.py", line 120, in enqueue_events_for_site
+    enqueue_events()
+    ~~~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/utils/scheduler.py", line 135, in enqueue_events
+    all_jobs = frappe.get_all("Scheduled Job Type", filters={"stopped": 0}, fields="*")
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/__init__.py", line 1385, in get_all
+    return get_list(doctype, *args, **kwargs)
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/__init__.py", line 1360, in get_list
+    return frappe.model.db_query.DatabaseQuery(doctype).execute(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/model/db_query.py", line 210, in execute
+    result = self.build_and_run()
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/model/db_query.py", line 251, in build_and_run
+    return frappe.db.sql(
+           ~~~~~~~~~~~~~^
+    	query,
+     ^^^^^^
+    ...<4 lines>...
+    	run=self.run,
+     ^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/database.py", line 248, in sql
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/database.py", line 146, in connect
+    self.get_connection()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/mariadb/mysqlclient.py", line 109, in get_connection
+    conn = self._get_connection()
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/mariadb/mysqlclient.py", line 114, in _get_connection
+    return self.create_connection()
+           ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/mariadb/mysqlclient.py", line 117, in create_connection
+    return MySQLdb.connect(**self.get_connection_settings())
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/lib/python3.13/site-packages/MySQLdb/__init__.py", line 121, in Connect
+    return Connection(*args, **kwargs)
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/lib/python3.13/site-packages/MySQLdb/connections.py", line 200, in __init__
+    super().__init__(*args, **kwargs2)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+MySQLdb.OperationalError: (1045, "Access denied for user 'frappeuser'@'localhost' (using password: YES)")
+2025-10-13 17:40:00,479 ERROR scheduler Exception in Enqueue Events for Site pocketledger.local
+Traceback (most recent call last):
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/utils/scheduler.py", line 120, in enqueue_events_for_site
+    enqueue_events()
+    ~~~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/utils/scheduler.py", line 135, in enqueue_events
+    all_jobs = frappe.get_all("Scheduled Job Type", filters={"stopped": 0}, fields="*")
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/__init__.py", line 1385, in get_all
+    return get_list(doctype, *args, **kwargs)
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/__init__.py", line 1360, in get_list
+    return frappe.model.db_query.DatabaseQuery(doctype).execute(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/model/db_query.py", line 210, in execute
+    result = self.build_and_run()
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/model/db_query.py", line 251, in build_and_run
+    return frappe.db.sql(
+           ~~~~~~~~~~~~~^
+    	query,
+     ^^^^^^
+    ...<4 lines>...
+    	run=self.run,
+     ^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/database.py", line 248, in sql
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/database.py", line 146, in connect
+    self.get_connection()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/mariadb/mysqlclient.py", line 109, in get_connection
+    conn = self._get_connection()
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/mariadb/mysqlclient.py", line 114, in _get_connection
+    return self.create_connection()
+           ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/mariadb/mysqlclient.py", line 117, in create_connection
+    return MySQLdb.connect(**self.get_connection_settings())
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/lib/python3.13/site-packages/MySQLdb/__init__.py", line 121, in Connect
+    return Connection(*args, **kwargs)
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/lib/python3.13/site-packages/MySQLdb/connections.py", line 200, in __init__
+    super().__init__(*args, **kwargs2)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+MySQLdb.OperationalError: (1045, "Access denied for user 'frappeuser'@'localhost' (using password: YES)")
+2025-10-13 17:44:00,508 ERROR scheduler Exception in Enqueue Events for Site pocketledger.local
+Traceback (most recent call last):
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/utils/scheduler.py", line 120, in enqueue_events_for_site
+    enqueue_events()
+    ~~~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/utils/scheduler.py", line 135, in enqueue_events
+    all_jobs = frappe.get_all("Scheduled Job Type", filters={"stopped": 0}, fields="*")
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/__init__.py", line 1385, in get_all
+    return get_list(doctype, *args, **kwargs)
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/__init__.py", line 1360, in get_list
+    return frappe.model.db_query.DatabaseQuery(doctype).execute(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/model/db_query.py", line 210, in execute
+    result = self.build_and_run()
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/model/db_query.py", line 251, in build_and_run
+    return frappe.db.sql(
+           ~~~~~~~~~~~~~^
+    	query,
+     ^^^^^^
+    ...<4 lines>...
+    	run=self.run,
+     ^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/database.py", line 248, in sql
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/database.py", line 146, in connect
+    self.get_connection()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/mariadb/mysqlclient.py", line 109, in get_connection
+    conn = self._get_connection()
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/mariadb/mysqlclient.py", line 114, in _get_connection
+    return self.create_connection()
+           ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/mariadb/mysqlclient.py", line 117, in create_connection
+    return MySQLdb.connect(**self.get_connection_settings())
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/lib/python3.13/site-packages/MySQLdb/__init__.py", line 121, in Connect
+    return Connection(*args, **kwargs)
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/lib/python3.13/site-packages/MySQLdb/connections.py", line 200, in __init__
+    super().__init__(*args, **kwargs2)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+MySQLdb.OperationalError: (1045, "Access denied for user 'frappeuser'@'localhost' (using password: YES)")
+2025-10-13 17:48:00,538 ERROR scheduler Exception in Enqueue Events for Site pocketledger.local
+Traceback (most recent call last):
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/utils/scheduler.py", line 120, in enqueue_events_for_site
+    enqueue_events()
+    ~~~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/utils/scheduler.py", line 135, in enqueue_events
+    all_jobs = frappe.get_all("Scheduled Job Type", filters={"stopped": 0}, fields="*")
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/__init__.py", line 1385, in get_all
+    return get_list(doctype, *args, **kwargs)
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/__init__.py", line 1360, in get_list
+    return frappe.model.db_query.DatabaseQuery(doctype).execute(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/model/db_query.py", line 210, in execute
+    result = self.build_and_run()
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/model/db_query.py", line 251, in build_and_run
+    return frappe.db.sql(
+           ~~~~~~~~~~~~~^
+    	query,
+     ^^^^^^
+    ...<4 lines>...
+    	run=self.run,
+     ^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/database.py", line 248, in sql
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/database.py", line 146, in connect
+    self.get_connection()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/mariadb/mysqlclient.py", line 109, in get_connection
+    conn = self._get_connection()
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/mariadb/mysqlclient.py", line 114, in _get_connection
+    return self.create_connection()
+           ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/mariadb/mysqlclient.py", line 117, in create_connection
+    return MySQLdb.connect(**self.get_connection_settings())
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/lib/python3.13/site-packages/MySQLdb/__init__.py", line 121, in Connect
+    return Connection(*args, **kwargs)
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/lib/python3.13/site-packages/MySQLdb/connections.py", line 200, in __init__
+    super().__init__(*args, **kwargs2)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+MySQLdb.OperationalError: (1045, "Access denied for user 'frappeuser'@'localhost' (using password: YES)")
+2025-10-13 17:52:00,567 ERROR scheduler Exception in Enqueue Events for Site pocketledger.local
+Traceback (most recent call last):
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/utils/scheduler.py", line 120, in enqueue_events_for_site
+    enqueue_events()
+    ~~~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/utils/scheduler.py", line 135, in enqueue_events
+    all_jobs = frappe.get_all("Scheduled Job Type", filters={"stopped": 0}, fields="*")
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/__init__.py", line 1385, in get_all
+    return get_list(doctype, *args, **kwargs)
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/__init__.py", line 1360, in get_list
+    return frappe.model.db_query.DatabaseQuery(doctype).execute(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/model/db_query.py", line 210, in execute
+    result = self.build_and_run()
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/model/db_query.py", line 251, in build_and_run
+    return frappe.db.sql(
+           ~~~~~~~~~~~~~^
+    	query,
+     ^^^^^^
+    ...<4 lines>...
+    	run=self.run,
+     ^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/database.py", line 248, in sql
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/database.py", line 146, in connect
+    self.get_connection()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/mariadb/mysqlclient.py", line 109, in get_connection
+    conn = self._get_connection()
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/mariadb/mysqlclient.py", line 114, in _get_connection
+    return self.create_connection()
+           ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/mariadb/mysqlclient.py", line 117, in create_connection
+    return MySQLdb.connect(**self.get_connection_settings())
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/lib/python3.13/site-packages/MySQLdb/__init__.py", line 121, in Connect
+    return Connection(*args, **kwargs)
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/lib/python3.13/site-packages/MySQLdb/connections.py", line 200, in __init__
+    super().__init__(*args, **kwargs2)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+MySQLdb.OperationalError: (1045, "Access denied for user 'frappeuser'@'localhost' (using password: YES)")
+2025-10-13 17:56:00,586 ERROR scheduler Exception in Enqueue Events for Site pocketledger.local
+Traceback (most recent call last):
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/utils/scheduler.py", line 120, in enqueue_events_for_site
+    enqueue_events()
+    ~~~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/utils/scheduler.py", line 135, in enqueue_events
+    all_jobs = frappe.get_all("Scheduled Job Type", filters={"stopped": 0}, fields="*")
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/__init__.py", line 1385, in get_all
+    return get_list(doctype, *args, **kwargs)
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/__init__.py", line 1360, in get_list
+    return frappe.model.db_query.DatabaseQuery(doctype).execute(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/model/db_query.py", line 210, in execute
+    result = self.build_and_run()
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/model/db_query.py", line 251, in build_and_run
+    return frappe.db.sql(
+           ~~~~~~~~~~~~~^
+    	query,
+     ^^^^^^
+    ...<4 lines>...
+    	run=self.run,
+     ^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/database.py", line 248, in sql
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/database.py", line 146, in connect
+    self.get_connection()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/mariadb/mysqlclient.py", line 109, in get_connection
+    conn = self._get_connection()
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/mariadb/mysqlclient.py", line 114, in _get_connection
+    return self.create_connection()
+           ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/frappe/frappe/database/mariadb/mysqlclient.py", line 117, in create_connection
+    return MySQLdb.connect(**self.get_connection_settings())
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/lib/python3.13/site-packages/MySQLdb/__init__.py", line 121, in Connect
+    return Connection(*args, **kwargs)
+  File "/home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/lib/python3.13/site-packages/MySQLdb/connections.py", line 200, in __init__
+    super().__init__(*args, **kwargs2)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+MySQLdb.OperationalError: (1045, "Access denied for user 'frappeuser'@'localhost' (using password: YES)")

@@ -1,0 +1,7 @@
+{
+ "db_name": "best_security",
+ "db_password": "Rick4450",
+ "db_type": "mariadb",
+ "db_user": "frappeuser",
+ "encryption_key": "oQ5SD7kS_EY6EXgd8zCsm7EQ_zz_ZKqQa9p3o5r3EGQ="
+}

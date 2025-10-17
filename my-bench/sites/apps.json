@@ -7,5 +7,25 @@
         "required": [],
         "idx": 1,
         "version": "16.0.0-dev"
+    },
+    "erpnext": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "cc0a8957607a77b05737b99ac7d502bb7accd7c9",
+            "branch": "version-15"
+        },
+        "required": [],
+        "idx": 2,
+        "version": "15.82.2"
+    },
+    "crm": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "03c2b49a06e482b244b223abc6745ad7df04c1df",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 3,
+        "version": "2.0.0-dev"
     }
 }

@@ -95,3 +95,149 @@
 2025-10-01 16:50:07,006 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench watch
 2025-10-01 16:50:07,042 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench worker
 2025-10-01 16:50:07,046 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench schedule
+2025-10-01 19:54:19,095 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench start
+2025-10-01 19:54:19,382 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench watch
+2025-10-01 19:54:19,394 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench worker
+2025-10-01 19:54:19,437 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench schedule
+2025-10-01 19:54:19,440 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench serve --port 8000
+2025-10-02 09:19:11,622 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench start
+2025-10-02 09:19:11,985 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench watch
+2025-10-02 09:19:11,992 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench worker
+2025-10-02 09:19:11,994 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench schedule
+2025-10-02 09:19:12,052 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench serve --port 8000
+2025-10-02 09:20:06,908 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench start
+2025-10-02 09:20:07,293 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench worker
+2025-10-02 09:20:07,298 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench serve --port 8000
+2025-10-02 09:20:07,345 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench watch
+2025-10-02 09:20:07,363 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench schedule
+2025-10-02 09:20:55,358 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench start
+2025-10-02 09:20:55,735 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench serve --port 8000
+2025-10-02 09:20:55,788 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench schedule
+2025-10-02 09:20:55,805 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench worker
+2025-10-02 09:20:55,809 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench watch
+2025-10-02 12:00:01,576 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench --verbose --site all backup
+2025-10-02 17:12:13,776 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench start
+2025-10-02 17:12:14,181 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench worker
+2025-10-02 17:12:14,184 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench watch
+2025-10-02 17:12:14,230 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench serve --port 8000
+2025-10-02 17:12:14,237 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench schedule
+2025-10-02 18:00:01,588 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench --verbose --site all backup
+2025-10-03 11:08:43,216 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench start
+2025-10-03 11:08:43,600 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench serve --port 8000
+2025-10-03 11:08:43,602 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench worker
+2025-10-03 11:08:43,675 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench watch
+2025-10-03 11:08:43,676 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench schedule
+2025-10-03 11:23:59,293 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench start
+2025-10-03 11:23:59,707 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench worker
+2025-10-03 11:23:59,719 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench serve --port 8000
+2025-10-03 11:23:59,738 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench watch
+2025-10-03 11:23:59,764 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench schedule
+2025-10-03 12:00:01,668 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench --verbose --site all backup
+2025-10-13 10:52:33,174 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench start
+2025-10-13 10:52:33,571 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench serve --port 8000
+2025-10-13 10:52:33,572 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench watch
+2025-10-13 10:52:33,580 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench worker
+2025-10-13 10:52:33,603 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench schedule
+2025-10-13 11:15:14,392 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench --version
+2025-10-13 11:34:19,485 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench version
+2025-10-13 11:40:16,598 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench get-app erpnext --branch version-15
+2025-10-13 11:40:17,884 LOG Getting erpnext
+2025-10-13 11:40:17,885 DEBUG cd ./apps && git clone https://github.com/frappe/erpnext.git --branch version-15 --depth 1 --origin upstream
+2025-10-13 11:40:40,357 LOG Installing erpnext
+2025-10-13 11:40:40,357 DEBUG cd /home/ricksy/Documents/FRAPPER_PROJECTS/my-bench && /home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/bin/python -m pip install --quiet --upgrade -e /home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/erpnext 
+2025-10-13 11:41:20,434 DEBUG cd /home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/erpnext && yarn install --check-files
+2025-10-13 11:41:23,021 DEBUG bench build --app erpnext
+2025-10-13 11:41:23,225 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench build --app erpnext
+2025-10-13 11:41:28,343 INFO A newer version of bench is available: 5.25.9 → 5.25.11
+2025-10-13 11:43:13,363 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench get-app erpnext
+2025-10-13 11:43:14,578 LOG Getting erpnext
+2025-10-13 11:43:14,578 DEBUG cd ./apps && git clone https://github.com/frappe/erpnext.git  --depth 1 --origin upstream
+2025-10-13 11:43:31,995 LOG Installing erpnext
+2025-10-13 11:43:31,996 DEBUG cd /home/ricksy/Documents/FRAPPER_PROJECTS/my-bench && /home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/bin/python -m pip install --quiet --upgrade -e /home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/erpnext 
+2025-10-13 11:44:42,525 DEBUG cd /home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/erpnext && yarn install --check-files
+2025-10-13 11:44:43,129 DEBUG bench build --app erpnext
+2025-10-13 11:44:43,336 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench build --app erpnext
+2025-10-13 11:44:51,803 INFO A newer version of bench is available: 5.25.9 → 5.25.11
+2025-10-13 11:45:46,736 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench --site ecosteam.local install-app erpnext
+2025-10-13 11:48:40,873 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench --site ecosteam.local uninstall-app erpnext
+2025-10-13 11:49:07,449 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench --site ecosteam.local install-app erpnext
+2025-10-13 11:49:22,640 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench --site ecosteam.local install-app erpnext
+2025-10-13 11:49:49,453 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench build
+2025-10-13 11:50:19,283 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench --site ecosteam.local migrate
+2025-10-13 11:50:46,254 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench start
+2025-10-13 11:50:46,622 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench serve --port 8000
+2025-10-13 11:50:46,649 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench schedule
+2025-10-13 11:50:46,696 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench worker
+2025-10-13 11:50:46,715 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench watch
+2025-10-13 11:52:35,096 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench start
+2025-10-13 11:52:35,484 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench worker
+2025-10-13 11:52:35,485 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench serve --port 8000
+2025-10-13 11:52:35,544 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench schedule
+2025-10-13 11:52:35,560 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench watch
+2025-10-13 12:00:01,629 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench --verbose --site all backup
+2025-10-13 16:17:25,509 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench start
+2025-10-13 16:17:25,922 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench watch
+2025-10-13 16:17:25,932 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench worker
+2025-10-13 16:17:25,959 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench serve --port 8000
+2025-10-13 16:17:25,968 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench schedule
+2025-10-13 18:00:02,066 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench --verbose --site all backup
+2025-10-14 00:00:01,479 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench --verbose --site all backup
+2025-10-14 12:00:01,268 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench --verbose --site all backup
+2025-10-14 18:00:01,842 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench --verbose --site all backup
+2025-10-15 09:35:49,364 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench start
+2025-10-15 09:35:49,730 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench serve --port 8000
+2025-10-15 09:35:49,756 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench watch
+2025-10-15 09:35:49,816 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench schedule
+2025-10-15 09:35:49,819 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench worker
+2025-10-15 10:34:14,230 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench get-app crm
+2025-10-15 10:34:15,893 LOG Getting crm
+2025-10-15 10:34:15,893 DEBUG cd ./apps && git clone https://github.com/frappe/crm.git  --depth 1 --origin upstream
+2025-10-15 10:34:49,011 LOG Installing crm
+2025-10-15 10:34:49,011 DEBUG cd /home/ricksy/Documents/FRAPPER_PROJECTS/my-bench && /home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/bin/python -m pip install --quiet --upgrade -e /home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/crm 
+2025-10-15 10:36:01,673 DEBUG cd /home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/crm && yarn install --check-files
+2025-10-15 10:38:17,779 DEBUG bench build --app crm
+2025-10-15 10:38:18,032 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench build --app crm
+2025-10-15 10:39:50,709 WARNING /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench get-app crm executed with exit code 1
+2025-10-15 10:39:52,162 INFO A newer version of bench is available: 5.25.9 → 5.25.11
+2025-10-15 10:39:55,451 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench get-app crm
+2025-10-15 10:40:04,864 WARNING /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench get-app crm executed with exit code 1
+2025-10-15 10:40:06,273 INFO A newer version of bench is available: 5.25.9 → 5.25.11
+2025-10-15 10:40:27,677 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench get-app crm
+2025-10-15 10:40:29,074 LOG Getting crm
+2025-10-15 10:40:29,075 DEBUG cd ./apps && git clone https://github.com/frappe/crm.git  --depth 1 --origin upstream
+2025-10-15 10:40:50,684 LOG Installing crm
+2025-10-15 10:40:50,685 DEBUG cd /home/ricksy/Documents/FRAPPER_PROJECTS/my-bench && /home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/env/bin/python -m pip install --quiet --upgrade -e /home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/crm 
+2025-10-15 10:40:55,458 DEBUG cd /home/ricksy/Documents/FRAPPER_PROJECTS/my-bench/apps/crm && yarn install --check-files
+2025-10-15 10:41:13,532 DEBUG bench build --app crm
+2025-10-15 10:41:13,758 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench build --app crm
+2025-10-15 10:43:03,696 INFO A newer version of bench is available: 5.25.9 → 5.25.11
+2025-10-15 10:46:29,274 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench --site ecosteam.local install-app crm
+2025-10-15 10:51:03,995 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench browse ecosteam.local --user Administrator
+2025-10-15 10:51:30,764 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench start
+2025-10-15 10:51:31,155 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench serve --port 8000
+2025-10-15 10:51:31,157 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench worker
+2025-10-15 10:51:31,225 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench schedule
+2025-10-15 10:51:31,238 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench watch
+2025-10-15 10:51:38,356 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench browse ecosteam.local --user Administrator
+2025-10-15 12:00:02,133 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench --verbose --site all backup
+2025-10-15 18:00:01,995 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench --verbose --site all backup
+2025-10-16 12:00:02,329 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench --verbose --site all backup
+2025-10-16 15:28:18,107 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench new-site bestsecurity.local  
+2025-10-16 15:28:36,561 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench new-site bestsecurity.local --mariadb-root-username root --mariadb-root-password  --db-name best_security --db-user frappeuser --db-password Rick4450 --admin-password admin --force
+2025-10-16 15:32:12,316 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench new-site bestsecurity.local  --mariadb-root-username root --mariadb-root-password  --db-name best_security --db-user frappeuser --db-password Rick4450 --admin-password admin --force
+2025-10-16 15:32:24,156 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench new-site bestsecurity.local --mariadb-root-username root --mariadb-root-password  --db-name best_security --db-user frappeuser --db-password Rick4450 --admin-password admin --force
+2025-10-16 15:35:59,656 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench drop-site bestsecurity.local --force
+2025-10-16 15:36:31,330 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench new-site bestsecurity.local --mariadb-root-username root --mariadb-root-password  --db-name best_security --db-user frappeuser --db-password Rick4450 --admin-password admin --force
+2025-10-16 15:46:31,859 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench start
+2025-10-16 15:46:32,230 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench watch
+2025-10-16 15:46:32,231 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench serve --port 8000
+2025-10-16 15:46:32,304 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench schedule
+2025-10-16 15:46:32,319 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench worker
+2025-10-16 15:46:49,024 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench new-site bestsecurity.local --mariadb-root-username root --mariadb-root-password  --db-name best_security --db-user frappeuser --db-password Rick4450 --admin-password admin --force
+2025-10-16 15:57:37,250 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench new-site bestsecurity.local --mariadb-root-username root --mariadb-root-password  --db-name best_security --db-user frappeuser --db-password Rick4450 --admin-password admin --force
+2025-10-16 16:05:17,883 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench new-site bestsecurity.local --mariadb-root-username root --mariadb-root-password  --db-name best_security --db-user frappeuser --db-password Rick4450 --admin-password admin --force
+2025-10-16 16:07:48,682 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench drop-site bestsecurity.local --force
+2025-10-16 16:13:30,396 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench new-site bestsecurity.local --mariadb-root-username root --mariadb-root-password Rick4450 --db-name best_security --db-user frappeuser --db-password Rick4450 --admin-password admin --force
+2025-10-16 18:00:01,653 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench --verbose --site all backup
+2025-10-17 00:00:02,182 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench --verbose --site all backup
+2025-10-17 12:00:01,618 INFO /home/ricksy/Documents/FRAPPER_PROJECTS/frappe-bench-env/bin/bench --verbose --site all backup

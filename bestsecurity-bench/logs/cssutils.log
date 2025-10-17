@@ -1,0 +1,4 @@
+2025-10-16 18:23:20,948 ERROR cssutils Property: Invalid value for "CSS Level 2.1" property: 1rem [1:17: margin-bottom]
+2025-10-16 18:23:20,949 ERROR cssutils Property: Invalid value for "CSS Level 2.1" property: fit-content [1:38: width]
+2025-10-17 11:31:49,020 ERROR cssutils Property: Invalid value for "CSS Level 2.1" property: 1rem [1:17: margin-bottom]
+2025-10-17 11:31:49,028 ERROR cssutils Property: Invalid value for "CSS Level 2.1" property: fit-content [1:38: width]
