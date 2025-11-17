@@ -1,0 +1,278 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:BOOK-{YYYY}-{#####}",
+ "creation": "2025-11-14 16:21:47.136293",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "booking_id",
+  "meeting_type",
+  "section_break_1",
+  "host_user",
+  "assigned_to",
+  "section_break_2",
+  "invitee_name",
+  "invitee_email",
+  "column_break_1",
+  "invitee_phone",
+  "invitee_timezone",
+  "schedule_section",
+  "scheduled_date",
+  "scheduled_start_time",
+  "scheduled_end_time",
+  "column_break_uwtm",
+  "status",
+  "status_color",
+  "location_and_meeting_details_section",
+  "location_details",
+  "meeting_link",
+  "additional_information_section",
+  "notes",
+  "custom_answers",
+  "cancellation_section",
+  "cancellation_notes",
+  "cancelled_by",
+  "tokens_and_security_section",
+  "reschedule_token",
+  "cancel_token",
+  "created_from_ip",
+  "notifications_section",
+  "reminder_sent",
+  "confirmation_sent",
+  "history",
+  "booking_history"
+ ],
+ "fields": [
+  {
+   "fieldname": "booking_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Booking ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "meeting_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Meeting Type",
+   "options": "Meeting Type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "host_user",
+   "fieldtype": "Link",
+   "label": "Host User",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "fieldname": "assigned_to",
+   "fieldtype": "Link",
+   "label": "Assigned To",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_1",
+   "fieldtype": "Section Break",
+   "label": "Host Information"
+  },
+  {
+   "fieldname": "section_break_2",
+   "fieldtype": "Section Break",
+   "label": "Invitee Information"
+  },
+  {
+   "fieldname": "invitee_name",
+   "fieldtype": "Data",
+   "label": "Invitee Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "invitee_email",
+   "fieldtype": "Data",
+   "label": "Invitee Email",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "invitee_phone",
+   "fieldtype": "Data",
+   "label": "Invitee Phone"
+  },
+  {
+   "fieldname": "invitee_timezone",
+   "fieldtype": "Select",
+   "label": "Invitee Timezone",
+   "options": "Africa/Cairo\nAmerica/New_York\nAmerica/Los_Angeles\nAmerica/Chicago\nAmerica/Denver\nAmerica/Toronto\nAsia/Dubai\nAsia/Kolkata\nAsia/Shanghai\nAsia/Tokyo\nAustralia/Sydney\nEurope/London\nEurope/Paris\nEurope/Berlin\nEurope/Copenhagen\nEurope/Stockholm\nEurope/Oslo\nEurope/Helsinki\nPacific/Auckland\nUTC"
+  },
+  {
+   "fieldname": "schedule_section",
+   "fieldtype": "Section Break",
+   "label": "Schedule"
+  },
+  {
+   "fieldname": "scheduled_date",
+   "fieldtype": "Date",
+   "label": "Scheduled Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "scheduled_start_time",
+   "fieldtype": "Time",
+   "label": "Scheduled Start Time",
+   "reqd": 1
+  },
+  {
+   "fieldname": "scheduled_end_time",
+   "fieldtype": "Time",
+   "label": "Scheduled End Time ",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_uwtm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Pending",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Pending\nConfirmed\nCancelled\nCompleted\nNo-show"
+  },
+  {
+   "fieldname": "status_color",
+   "fieldtype": "Data",
+   "label": "Status Color"
+  },
+  {
+   "fieldname": "location_and_meeting_details_section",
+   "fieldtype": "Section Break",
+   "label": "Location And Meeting Details"
+  },
+  {
+   "fieldname": "location_details",
+   "fieldtype": "Small Text",
+   "label": "Location Details"
+  },
+  {
+   "fieldname": "meeting_link",
+   "fieldtype": "Data",
+   "label": "Meeting Link"
+  },
+  {
+   "fieldname": "additional_information_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Information"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Text",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "custom_answers",
+   "fieldtype": "Code",
+   "label": "Custom Answers",
+   "options": "JSON"
+  },
+  {
+   "fieldname": "cancellation_section",
+   "fieldtype": "Section Break",
+   "label": "Cancellation"
+  },
+  {
+   "fieldname": "cancellation_notes",
+   "fieldtype": "Small Text",
+   "label": "Cancellation Notes"
+  },
+  {
+   "fieldname": "cancelled_by",
+   "fieldtype": "Select",
+   "label": "Cancelled By",
+   "options": "Host\nInvitee"
+  },
+  {
+   "fieldname": "tokens_and_security_section",
+   "fieldtype": "Section Break",
+   "label": "Tokens And Security"
+  },
+  {
+   "fieldname": "reschedule_token",
+   "fieldtype": "Password",
+   "label": "Reschedule Token"
+  },
+  {
+   "fieldname": "cancel_token",
+   "fieldtype": "Password",
+   "label": "Cancel Token"
+  },
+  {
+   "fieldname": "created_from_ip",
+   "fieldtype": "Data",
+   "label": "Created From IP"
+  },
+  {
+   "fieldname": "notifications_section",
+   "fieldtype": "Section Break",
+   "label": "Notifications"
+  },
+  {
+   "default": "0",
+   "fieldname": "reminder_sent",
+   "fieldtype": "Check",
+   "label": "Reminder Sent"
+  },
+  {
+   "default": "0",
+   "fieldname": "confirmation_sent",
+   "fieldtype": "Check",
+   "label": "Confirmation Sent"
+  },
+  {
+   "fieldname": "history",
+   "fieldtype": "Section Break",
+   "label": "History"
+  },
+  {
+   "fieldname": "booking_history",
+   "fieldtype": "Table",
+   "label": "Booking History",
+   "options": "Booking History"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-14 18:09:49.437704",
+ "modified_by": "Administrator",
+ "module": "Calendar Booking",
+ "name": "Meeting Booking",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

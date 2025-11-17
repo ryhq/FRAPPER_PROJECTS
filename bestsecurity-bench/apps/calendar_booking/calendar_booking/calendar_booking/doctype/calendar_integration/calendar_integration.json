@@ -1,0 +1,161 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "prompt",
+ "creation": "2025-11-14 18:12:07.928509",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "integration_name",
+  "user",
+  "integration_type_section",
+  "integration_type",
+  "is_active",
+  "oauth_credentials_section",
+  "access_token",
+  "refresh_token",
+  "token_expiry",
+  "column_break_ifmn",
+  "calendar_id",
+  "ical_url",
+  "section_break_tipj",
+  "sync_settings",
+  "last_sync",
+  "column_break_khne",
+  "sync_status",
+  "sync_error_message"
+ ],
+ "fields": [
+  {
+   "fieldname": "integration_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Integration Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "user",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "User",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "fieldname": "integration_type_section",
+   "fieldtype": "Section Break",
+   "label": "Integration Type"
+  },
+  {
+   "fieldname": "integration_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Integration Type",
+   "options": "Google Calendar\nMicrosoft Outlook\niCal",
+   "reqd": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active"
+  },
+  {
+   "fieldname": "oauth_credentials_section",
+   "fieldtype": "Section Break",
+   "label": "OAuth Credentials"
+  },
+  {
+   "fieldname": "access_token",
+   "fieldtype": "Password",
+   "label": "Access Token"
+  },
+  {
+   "fieldname": "refresh_token",
+   "fieldtype": "Password",
+   "label": "Refresh Token"
+  },
+  {
+   "fieldname": "token_expiry",
+   "fieldtype": "Datetime",
+   "label": "Token Expiry"
+  },
+  {
+   "fieldname": "column_break_ifmn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "calendar_id",
+   "fieldtype": "Data",
+   "label": "Calendar ID"
+  },
+  {
+   "fieldname": "ical_url",
+   "fieldtype": "Data",
+   "label": "iCal URL"
+  },
+  {
+   "fieldname": "section_break_tipj",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "One-way (Read)",
+   "fieldname": "sync_settings",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Sync Settings",
+   "options": "One-way (Read)\nTwo-way (Read/Write)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "last_sync",
+   "fieldtype": "Datetime",
+   "label": "Last Sync"
+  },
+  {
+   "fieldname": "column_break_khne",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Never Synced",
+   "fieldname": "sync_status",
+   "fieldtype": "Select",
+   "label": "Sync Status",
+   "options": "Success\nFailed\nPending\nNever Synced"
+  },
+  {
+   "fieldname": "sync_error_message",
+   "fieldtype": "Small Text",
+   "label": "Sync Error Message"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-14 18:18:38.824973",
+ "modified_by": "Administrator",
+ "module": "Calendar Booking",
+ "name": "Calendar Integration",
+ "naming_rule": "Set by user",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

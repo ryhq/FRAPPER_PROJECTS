@@ -1,0 +1,129 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:SYNC-{#####}",
+ "creation": "2025-11-14 18:20:01.597977",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "user",
+  "integration",
+  "event_details_section",
+  "external_event_id",
+  "event_summary",
+  "column_break_zksv",
+  "event_start",
+  "event_end",
+  "sync_information_section",
+  "event_status",
+  "last_synced",
+  "column_break_odlg",
+  "sync_hash"
+ ],
+ "fields": [
+  {
+   "fieldname": "user",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "User",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "fieldname": "integration",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Integration",
+   "options": "Calendar Integration",
+   "reqd": 1
+  },
+  {
+   "fieldname": "event_details_section",
+   "fieldtype": "Section Break",
+   "label": "Event Details"
+  },
+  {
+   "fieldname": "external_event_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "External Event ID",
+   "reqd": 1
+  },
+  {
+   "fieldname": "event_summary",
+   "fieldtype": "Data",
+   "label": "Event Summary"
+  },
+  {
+   "fieldname": "column_break_zksv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "event_start",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "Event Start",
+   "reqd": 1
+  },
+  {
+   "fieldname": "event_end",
+   "fieldtype": "Datetime",
+   "label": "Event End",
+   "reqd": 1
+  },
+  {
+   "default": "Busy",
+   "fieldname": "sync_information_section",
+   "fieldtype": "Section Break",
+   "label": "Sync Information"
+  },
+  {
+   "fieldname": "event_status",
+   "fieldtype": "Select",
+   "label": "Event Status",
+   "options": "Busy\nFree\nTentative"
+  },
+  {
+   "fieldname": "last_synced",
+   "fieldtype": "Datetime",
+   "label": "Last Synced"
+  },
+  {
+   "fieldname": "column_break_odlg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sync_hash",
+   "fieldtype": "Data",
+   "label": "Sync Hash"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-14 18:24:46.059112",
+ "modified_by": "Administrator",
+ "module": "Calendar Booking",
+ "name": "Calendar Event Sync",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

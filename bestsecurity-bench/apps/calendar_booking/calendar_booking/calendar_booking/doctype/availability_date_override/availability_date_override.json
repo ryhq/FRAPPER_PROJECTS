@@ -1,0 +1,70 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-11-13 18:03:30.285920",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "date",
+  "available",
+  "column_break_moup",
+  "custom_hours_start",
+  "custom_hours_end",
+  "section_break_kacz",
+  "reason"
+ ],
+ "fields": [
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Date",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "available",
+   "fieldtype": "Check",
+   "label": "Available"
+  },
+  {
+   "fieldname": "column_break_moup",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "custom_hours_start",
+   "fieldtype": "Time",
+   "label": "Custom Hours Start"
+  },
+  {
+   "fieldname": "custom_hours_end",
+   "fieldtype": "Time",
+   "label": "Custom Hours End"
+  },
+  {
+   "fieldname": "section_break_kacz",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "reason",
+   "fieldtype": "Small Text",
+   "label": "Reason"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-11-13 18:05:53.907335",
+ "modified_by": "Administrator",
+ "module": "Calendar Booking",
+ "name": "Availability Date Override",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,131 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "prompt",
+ "creation": "2025-11-13 17:46:13.978465",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "rule_name",
+  "user",
+  "section_break_1",
+  "buffer_time_before",
+  "buffer_time_after",
+  "column_break_vmbk",
+  "max_bookings_per_day",
+  "max_bookings_per_week",
+  "section_break_2",
+  "column_break_rbji",
+  "min_notice_hours",
+  "max_days_advance",
+  "date_overrides_section",
+  "date_overrides"
+ ],
+ "fields": [
+  {
+   "fieldname": "rule_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Rule Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "user",
+   "fieldtype": "Link",
+   "label": "User",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "buffer_time_before",
+   "fieldtype": "Int",
+   "label": "Buffer Time Before (Minutes)"
+  },
+  {
+   "default": "0",
+   "fieldname": "buffer_time_after",
+   "fieldtype": "Int",
+   "label": "Buffer Time After (Minutes)"
+  },
+  {
+   "fieldname": "max_bookings_per_day",
+   "fieldtype": "Int",
+   "label": "Max Bookings Per Day"
+  },
+  {
+   "fieldname": "max_bookings_per_week",
+   "fieldtype": "Int",
+   "label": "Max Bookings Per Week"
+  },
+  {
+   "default": "2",
+   "fieldname": "min_notice_hours",
+   "fieldtype": "Int",
+   "label": "Minimum Notice (Hours)"
+  },
+  {
+   "default": "60",
+   "fieldname": "max_days_advance",
+   "fieldtype": "Int",
+   "label": "Maximum Days in Advance"
+  },
+  {
+   "fieldname": "section_break_1",
+   "fieldtype": "Section Break",
+   "label": "Buffer Times"
+  },
+  {
+   "fieldname": "column_break_vmbk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_rbji",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_2",
+   "fieldtype": "Section Break",
+   "label": "Booking Window"
+  },
+  {
+   "fieldname": "date_overrides_section",
+   "fieldtype": "Section Break",
+   "label": "Date Overrides"
+  },
+  {
+   "fieldname": "date_overrides",
+   "fieldtype": "Table",
+   "label": "Date Overrides",
+   "options": "Availability Date Override"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-13 18:10:47.523468",
+ "modified_by": "Administrator",
+ "module": "Calendar Booking",
+ "name": "Availability Rule",
+ "naming_rule": "Set by user",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
