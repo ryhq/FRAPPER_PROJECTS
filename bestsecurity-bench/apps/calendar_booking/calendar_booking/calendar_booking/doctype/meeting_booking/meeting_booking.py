@@ -13,8 +13,8 @@ class MeetingBooking(Document):
 	def validate(self):
 		"""Validate meeting booking fields"""
 		self.validate_email()
-		self.validate_scheduled_times()
-		self.calculate_end_time()
+		self.calculate_end_time()  # Calculate end time FIRST
+		self.validate_scheduled_times()  # Then validate times
 		self.set_assigned_to()
 		self.validate_booking_window()
 		# Note: Conflict checking will be done in before_insert
@@ -85,14 +85,14 @@ class MeetingBooking(Document):
 				indicator='orange',
 				alert=True
 			)
-	
+  
 	def calculate_end_time(self):
 		"""Calculate end time from start time + meeting type duration"""
 		if not self.meeting_type or not self.scheduled_start_time:
 			return
 		
-		# If end time is already set, don't override
-		if self.scheduled_end_time and not self.is_new():
+		# If end time is already set AND start time hasn't changed, don't override
+		if self.scheduled_end_time and not self.has_value_changed("scheduled_start_time"):
 			return
 		
 		# Get meeting type duration

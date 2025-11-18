@@ -2,7 +2,7 @@
  "actions": [],
  "allow_rename": 1,
  "autoname": "field:slug",
- "creation": "2025-11-13 18:21:12.833544",
+ "creation": "2025-11-14 20:07:54.593782",
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
@@ -14,7 +14,7 @@
   "section_break_1",
   "description",
   "duration",
-  "colo",
+  "color",
   "column_break_stqp",
   "location_type",
   "video_platform",
@@ -83,14 +83,6 @@
    "fieldtype": "Int",
    "label": "Duration (Minutes)",
    "non_negative": 1,
-   "reqd": 1
-  },
-  {
-   "default": "Green",
-   "fieldname": "colo",
-   "fieldtype": "Select",
-   "label": "Color",
-   "options": "Green\nYellow\nRed\nBlue\nPurple",
    "reqd": 1
   },
   {
@@ -184,12 +176,20 @@
    "fieldtype": "Link",
    "label": "Confirmation Email Template",
    "options": "Email Template"
+  },
+  {
+   "default": "Green",
+   "fieldname": "color",
+   "fieldtype": "Select",
+   "label": "Color",
+   "options": "Green\nYellow\nRed\nBlue\nPurple",
+   "reqd": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-11-13 18:39:52.571701",
+ "modified": "2025-11-18 11:33:20.231748",
  "modified_by": "Administrator",
  "module": "Calendar Booking",
  "name": "Meeting Type",
