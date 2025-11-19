@@ -245,3 +245,7 @@ app_license = "mit"
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
 
+# Website route handlers
+website_route_rules = [
+    {"from_route": "/oauth/google/callback", "to_route": "/api/method/calendar_booking.api.oauth.google_callback"},
+]
